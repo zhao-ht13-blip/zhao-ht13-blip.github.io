@@ -24,7 +24,27 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel latticed column",
+        "Pocket column base",
+        "Finite element analysis",
+        "Mechanical model",
+        "Design method"
+      ],
+      "zh": [
+        "格构式钢柱",
+        "杯口柱脚",
+        "有限元分析",
+        "力学模型",
+        "设计方法"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/397380546_Investigation_of_pocket_base_connections_for_steel_latticed_columns_Simulation_mechanical_model_and_design"
+    }
   },
   {
     "id": "hz002",
@@ -52,7 +72,27 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structure",
+        "Shear panel damper",
+        "Cyclic test",
+        "Finite element",
+        "Fracture prediction"
+      ],
+      "zh": [
+        "钢结构",
+        "剪切型阻尼器",
+        "循环加载试验",
+        "有限元",
+        "断裂预测"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/367937588_Experimental_and_numerical_study_of_undersized_shear_panel_dampers_with_bolted_connections"
+    }
   },
   {
     "id": "hz003",
@@ -77,7 +117,27 @@
     "note": "Cyclic tests on nine full-scale buckling-restrained braces compared LY100, LY160 and LY225 cores. LY100 showed the strongest cyclic hardening, with strain-hardening adjustment factors of 2.50–2.94.",
     "note_zh": "9 个足尺防屈曲支撑采用 LY100、LY160 和 LY225 芯材。循环加载下，LY100 的强化最显著，应变强化调整系数为 2.50–2.94。",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structure",
+        "Low yield point steel",
+        "Buckling-restrained brace",
+        "Cyclic behaviour",
+        "Full-scale test"
+      ],
+      "zh": [
+        "钢结构",
+        "低屈服点钢",
+        "防屈曲支撑",
+        "循环性能",
+        "足尺试验"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/366394337_Experimental_study_on_cyclic_behaviour_of_low_yield_point_steel_buckling-restrained_braces"
+    }
   },
   {
     "id": "hz004",
@@ -103,7 +163,29 @@
     "note": "After validation against tests, a 16-model study of retrofitted joints identified haunch depth and column compression as the main influences on the gain in panel-zone moment resistance.",
     "note_zh": "研究人员以试验核验有限元模型，对 16 个焊接加腋梁柱节点模型开展参数分析。加腋高度和柱轴压力是影响扩大节点域抗弯承载力增幅的主要因素。",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structure",
+        "Finite element",
+        "Retrofitting",
+        "Beam-to-column joint",
+        "Welded haunch",
+        "Moment resistance"
+      ],
+      "zh": [
+        "钢结构",
+        "有限元",
+        "加固改造",
+        "梁柱节点",
+        "焊接加腋",
+        "抗弯承载力"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/354198934_Finite_element_analysis_and_design_of_retrofitted_beam-to-column_joints_with_welded_haunches"
+    }
   },
   {
     "id": "hz005",
@@ -129,7 +211,27 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structure",
+        "Retrofitting",
+        "Beam-to-column joint",
+        "Welding haunch",
+        "Finite element analysis"
+      ],
+      "zh": [
+        "钢结构",
+        "加固改造",
+        "梁柱节点",
+        "焊接加腋",
+        "有限元分析"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/353306003_Numerical_simulation_and_mechanical_model_of_steel_beam-to-column_joints_retrofitted_by_haunches"
+    }
   },
   {
     "id": "hz006",
@@ -158,7 +260,29 @@
     "note": "Tests on 45 ER50-6 carbon steel coupons compared natural cooling with compressed air and water spray during wire arc additive manufacturing (WAAM). With active cooling, productivity reached up to 2.35 times that with natural cooling. Mean yield strength was similar, while fracture strain fell by up to 12%.",
     "note_zh": "研究对比了三种冷却条件下的 45 个 ER50-6 电弧增材碳钢拉伸试样。采用主动层间冷却时，生产效率最高达到自然冷却的 2.35 倍，平均屈服强度接近，断裂应变最多降低 12%。",
     "resource": "https://spiral.imperial.ac.uk/entities/publication/ba50e962-01c7-4633-b2f9-18f4386f2f5f",
-    "resource_type": "aam"
+    "resource_type": "aam",
+    "keywords": {
+      "en": [
+        "metal 3D printing",
+        "wire arc additive manufacturing (WAAM)",
+        "carbon steels",
+        "mechanical properties",
+        "active interlayer cooling (AIC)",
+        "tensile coupon tests"
+      ],
+      "zh": [
+        "金属3D打印",
+        "电弧增材制造（WAAM）",
+        "碳钢",
+        "力学性能",
+        "主动层间冷却（AIC）",
+        "拉伸试验"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://spiral.imperial.ac.uk/entities/publication/ba50e962-01c7-4633-b2f9-18f4386f2f5f"
+    }
   },
   {
     "id": "hz007",
@@ -188,7 +312,29 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "GJ steel",
+        "Thick steel plates",
+        "Heat-affected zone",
+        "Butt welds",
+        "Cyclic loading",
+        "Constitutive model"
+      ],
+      "zh": [
+        "建筑结构用钢（GJ钢）",
+        "厚钢板",
+        "热影响区",
+        "对接焊缝",
+        "循环加载",
+        "本构模型"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/395733617_Mechanical_properties_and_constitutive_models_of_the_heat-affected_zone_in_Q345GJ_thick_steel_plates"
+    }
   },
   {
     "id": "hz008",
@@ -215,7 +361,29 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structure",
+        "Retrofitting",
+        "Assembled sleeve",
+        "Overall stability",
+        "Finite element",
+        "Design method"
+      ],
+      "zh": [
+        "钢结构",
+        "加固改造",
+        "装配式套筒",
+        "整体稳定",
+        "有限元",
+        "设计方法"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/396299007_Retrofitting_of_circular_steel_tubes_against_overall_buckling_using_stiffened_sleeves_Simulation_and_design"
+    }
   },
   {
     "id": "hz009",
@@ -241,7 +409,23 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "bolted extended end-plate connections",
+        "prefabricated cover plates",
+        "beam-to-column joints",
+        "joint retrofitting",
+        "connection testing"
+      ],
+      "zh": [
+        "螺栓连接外伸端板",
+        "预制盖板组件",
+        "梁柱节点",
+        "节点加固",
+        "连接试验"
+      ]
+    }
   },
   {
     "id": "hz010",
@@ -269,7 +453,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "weak bolted end-plate connections",
+        "prefabricated cover plates",
+        "retrofitting under load",
+        "beam-to-column joints"
+      ],
+      "zh": [
+        "薄弱螺栓端板连接",
+        "预制盖板组件",
+        "荷载作用下加固",
+        "梁柱节点"
+      ]
+    }
   },
   {
     "id": "hz011",
@@ -297,7 +495,29 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structure",
+        "Assembled sleeve",
+        "Prefabricated partial sleeves",
+        "Overall stability",
+        "Experimental investigation",
+        "Design method"
+      ],
+      "zh": [
+        "钢结构",
+        "装配式套筒",
+        "预制局部套筒",
+        "整体稳定",
+        "试验研究",
+        "设计方法"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/397936703_Improving_the_buckling_behaviour_of_circular_steel_tubes_using_prefabricated_partial_sleeves"
+    }
   },
   {
     "id": "hz012",
@@ -326,7 +546,23 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "hybrid stainless steel girders",
+        "shear resistance",
+        "shear testing",
+        "numerical modelling",
+        "shear design"
+      ],
+      "zh": [
+        "混合不锈钢梁",
+        "抗剪承载力",
+        "受剪试验",
+        "数值建模",
+        "抗剪设计"
+      ]
+    }
   },
   {
     "id": "hz013",
@@ -356,7 +592,23 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "modular integrated construction (MiC)",
+        "photovoltaic glass curtain walls",
+        "building-integrated photovoltaics (BIPV)",
+        "seismic performance",
+        "structural testing"
+      ],
+      "zh": [
+        "模块化集成建筑（MiC）",
+        "光伏玻璃幕墙",
+        "建筑光伏一体化（BIPV）",
+        "抗震性能",
+        "结构试验"
+      ]
+    }
   },
   {
     "id": "hz014",
@@ -386,7 +638,29 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structures",
+        "Beam-to-column joints",
+        "Concrete-filled steel tubular column",
+        "Local connection resistance",
+        "Cyclic loading",
+        "Seismic behaviour"
+      ],
+      "zh": [
+        "钢结构",
+        "梁柱节点",
+        "钢管混凝土柱",
+        "局部连接承载力",
+        "循环荷载",
+        "抗震性能"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/395399719_Experimental_investigation_on_local_connection_behaviour_of_thick-flange_steel_beam_to_CFST_column_joints_under_cyclic_loadings"
+    }
   },
   {
     "id": "hz015",
@@ -413,7 +687,29 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structure",
+        "Beam-column",
+        "Global stability",
+        "Experimental study",
+        "Finite element",
+        "Design method"
+      ],
+      "zh": [
+        "钢结构",
+        "压弯构件",
+        "整体稳定",
+        "试验研究",
+        "有限元",
+        "设计方法"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/395399239_Experimental_and_numerical_study_on_stability_of_symmetric_L-shaped_box-T_section_beam-column"
+    }
   },
   {
     "id": "hz016",
@@ -440,7 +736,29 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structure",
+        "Beam-column",
+        "Global buckling",
+        "Box-T section",
+        "Experiment",
+        "Finite element model"
+      ],
+      "zh": [
+        "钢结构",
+        "压弯构件",
+        "整体屈曲",
+        "方钢管与T形钢组合截面",
+        "试验",
+        "有限元模型"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/393723753_Experimental_study_on_global_buckling_behaviour_of_T-shaped_box-T_section_beam-column"
+    }
   },
   {
     "id": "hz017",
@@ -468,7 +786,29 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Building integrated photovoltaics",
+        "Laminated glass",
+        "Glazed glass",
+        "Aluminum foam panel",
+        "Flexural performance",
+        "Photoelectric property"
+      ],
+      "zh": [
+        "建筑光伏一体化",
+        "夹层玻璃",
+        "彩釉玻璃",
+        "泡沫铝板",
+        "抗弯性能",
+        "光电性能"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/395991415_Experimental_investigation_of_the_flexural_performance_and_photoelectric_properties_of_building_integrated_photovoltaic_BIPV_laminated_glass"
+    }
   },
   {
     "id": "hz018",
@@ -494,7 +834,27 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structure",
+        "Latticed column",
+        "Pocket column base",
+        "Experimental study",
+        "Finite element analysis"
+      ],
+      "zh": [
+        "钢结构",
+        "格构式柱",
+        "杯口柱脚",
+        "试验研究",
+        "有限元分析"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/393129744_Experimental_and_numerical_study_of_pocket_base_connections_for_steel_latticed_columns_under_cyclic_loadings"
+    }
   },
   {
     "id": "hz019",
@@ -521,7 +881,27 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structure",
+        "Box-T built-up section column",
+        "Beam-to-column joint",
+        "Seismic behavior",
+        "Panel zone"
+      ],
+      "zh": [
+        "钢结构",
+        "方钢管与T形钢组合截面柱",
+        "梁柱节点",
+        "抗震性能",
+        "节点域"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/393108820_Experimental_Study_on_the_Seismic_Behavior_of_Steel_Joints_Between_I-Beam_and_Box-T_Built-up_Section_Columns"
+    }
   },
   {
     "id": "hz020",
@@ -550,7 +930,29 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structure",
+        "Welded connection",
+        "Thick steel plate",
+        "Cyclic behaviour",
+        "Monotonic behaviour",
+        "Cyclic loading protocol"
+      ],
+      "zh": [
+        "钢结构",
+        "焊接连接",
+        "厚钢板",
+        "循环受力性能",
+        "单调受力性能",
+        "循环加载制度"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/389516646_Experimental_study_on_cruciform_welded_connections_with_thick_steel_plates_in_moment-resisting_beam-to-column_joints"
+    }
   },
   {
     "id": "hz021",
@@ -577,7 +979,31 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structure",
+        "L-shaped column",
+        "Eccentric compression",
+        "Buckling behavior",
+        "Experimental study",
+        "Finite element analysis",
+        "Design method"
+      ],
+      "zh": [
+        "钢结构",
+        "L形柱",
+        "偏心受压",
+        "屈曲性能",
+        "试验研究",
+        "有限元分析",
+        "设计方法"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/388821593_Investigations_on_buckling_behavior_of_asymmetric_L-shaped_box-T_section_columns_under_eccentric_compression"
+    }
   },
   {
     "id": "hz022",
@@ -604,7 +1030,29 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structure",
+        "High strength steel",
+        "Low yield point steel",
+        "Buckling-restrained brace",
+        "Seismic",
+        "Finite element"
+      ],
+      "zh": [
+        "钢结构",
+        "高强钢",
+        "低屈服点钢",
+        "防屈曲支撑",
+        "抗震",
+        "有限元"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/387821268_Numerical_study_on_cyclic_behaviour_of_triple_grades_hybrid_high-performance_steel_structure"
+    }
   },
   {
     "id": "hz023",
@@ -630,7 +1078,27 @@
     "note": "Quasi-static and shaking-table tests provided benchmarks for beam–shell models of high-strength steel moment frames. Computation time fell by 41.0–66.9% relative to uniformly meshed all-shell models in the benchmark cases.",
     "note_zh": "以拟静力和振动台试验核验高强钢抗弯框架的梁壳多尺度模型。相较于均匀网格全壳模型，所测算例的计算时间缩短了 41.0%–66.9%。",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structure",
+        "High-strength steel",
+        "Moment-resisting frame",
+        "Multi-scale modelling",
+        "Finite element"
+      ],
+      "zh": [
+        "钢结构",
+        "高强钢",
+        "抗弯框架",
+        "多尺度建模",
+        "有限元"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/386884268_Numerical_Study_on_the_Seismic_Behaviour_of_High-Strength_Steel_Moment-Resisting_Frames_Multi-Scale_Modelling_and_Validation"
+    }
   },
   {
     "id": "hz024",
@@ -658,7 +1126,25 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Double-sided beam-to-column connection",
+        "Plate-reinforced connection",
+        "Box column",
+        "Experimental study"
+      ],
+      "zh": [
+        "双侧梁柱节点",
+        "板件加强节点",
+        "箱形柱",
+        "试验研究"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/387272374_Seismic_performance_of_double-sided_plate-reinforced_connections_between_steel_beams_and_built-up_box_columns"
+    }
   },
   {
     "id": "hz025",
@@ -684,7 +1170,29 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structure",
+        "Compression member",
+        "Assembled sleeve",
+        "Retrofit",
+        "Overall stability",
+        "Experimental investigation"
+      ],
+      "zh": [
+        "钢结构",
+        "受压构件",
+        "装配式套筒",
+        "加固",
+        "整体稳定",
+        "试验研究"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/387301865_Retrofitting_of_circular_steel_tubes_against_overall_buckling_using_stiffened_sleeves_Concept_and_experiments"
+    }
   },
   {
     "id": "hz026",
@@ -711,7 +1219,31 @@
     "note": "Pushover and nonlinear response history analyses compared combinations of steel grades. Relative to a conventional buckling-restrained braced frame, the hybrid designs studied showed 8.4–12% greater load capacity and 34–35% greater deformation capacity.",
     "note_zh": "通过静力推覆和非线性时程分析比较钢级搭配。相对普通钢防屈曲支撑框架，所研究混用框架的承载力提高了 8.4%–12%，变形能力提高了 34%–35%。",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structure",
+        "High strength steel",
+        "Low yield point steel",
+        "Buckling-restrained brace",
+        "Pushover analysis",
+        "Nonlinear time-history analysis",
+        "Design method"
+      ],
+      "zh": [
+        "钢结构",
+        "高强钢",
+        "低屈服点钢",
+        "防屈曲支撑",
+        "静力弹塑性分析",
+        "非线性时程分析",
+        "设计方法"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/389175052_Finite_element_analysis_and_design_of_triple_grades_hybrid_high-performance_steel_structure_TGHSS"
+    }
   },
   {
     "id": "hz027",
@@ -741,7 +1273,27 @@
     "note": "Cyclic tests on three internal-diaphragm joints connected beams with 40 mm flanges to square concrete-filled steel tubular columns. Thinner tube walls reduced joint resistance, stiffness and ductility.",
     "note_zh": "三个内隔板式厚翼缘钢梁与方钢管混凝土柱节点均采用 40 mm 厚梁翼缘。循环加载试验显示，减薄柱壁会降低节点承载力、刚度和延性。",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Steel structures",
+        "Beam-to-column joints",
+        "Concrete-filled steel tubular column",
+        "Seismic behaviour",
+        "Cyclic loading"
+      ],
+      "zh": [
+        "钢结构",
+        "梁柱节点",
+        "钢管混凝土柱",
+        "抗震性能",
+        "循环荷载"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/383662780_Experimental_study_on_seismic_behaviour_of_thick-flange_steel_beam_to_square_CFST_column_joints_with_internal_diaphragms"
+    }
   },
   {
     "id": "hz028",
@@ -770,7 +1322,27 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Thick steel plates",
+        "Butt welds",
+        "GJ steel",
+        "Material property",
+        "Constitutive model"
+      ],
+      "zh": [
+        "厚钢板",
+        "对接焊缝",
+        "建筑结构用钢（GJ钢）",
+        "材料性能",
+        "本构模型"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/375792732_Mechanical_properties_and_constitutive_models_of_butt-welds_in_Q345GJ_thick_steel_plates"
+    }
   },
   {
     "id": "hz029",
@@ -799,7 +1371,27 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "High strength steel",
+        "Beam-to-column connection",
+        "Flange-plate connection",
+        "Box column",
+        "Experimental study"
+      ],
+      "zh": [
+        "高强钢",
+        "梁柱节点",
+        "翼缘板式连接",
+        "箱形柱",
+        "试验研究"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/374758719_Experimental_study_on_seismic_behavior_of_high_strength_steel_flange-plate_connections_with_box_columns"
+    }
   },
   {
     "id": "hz030",
@@ -827,7 +1419,27 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Thick steel plate",
+        "Q345GJ steel",
+        "Monotonic loading",
+        "Cyclic loading",
+        "Constitutive model"
+      ],
+      "zh": [
+        "厚钢板",
+        "Q345GJ钢",
+        "单调加载",
+        "循环加载",
+        "本构模型"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/374199338_Mechanical_properties_and_constitutive_model_of_Q345GJ_thick_steel_plate_in_China"
+    }
   },
   {
     "id": "hz031",
@@ -856,7 +1468,27 @@
     "note": "Six full-scale cyclic tests paired Q355 beams with Q460 or Q690 box columns. Four of the five cover-plate connections exceeded 0.06 rad in peak storey drift and met AISC special moment frame criteria.",
     "note_zh": "对 5 个盖板加强节点和 1 个未加强节点进行足尺循环加载，采用 Q355 钢梁和 Q460 或 Q690 箱形柱。其中 4 个加强节点的最大层间位移角超过 0.06 rad，满足 AISC 特殊抗弯框架要求。",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "High strength steel",
+        "Beam-to-column connection",
+        "Cover-plate connection",
+        "Box column",
+        "Experimental study"
+      ],
+      "zh": [
+        "高强钢",
+        "梁柱节点",
+        "盖板加强连接",
+        "箱形柱",
+        "试验研究"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/374121820_Experimental_study_on_seismic_behavior_of_cover-plate_connections_between_steel_beams_and_high_strength_steel_box_columns"
+    }
   },
   {
     "id": "hz032",
@@ -882,7 +1514,27 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Accelerated corrosion",
+        "Structural steel",
+        "Mechanical properties",
+        "Corrosion morphology",
+        "Simulation method"
+      ],
+      "zh": [
+        "加速腐蚀",
+        "结构钢",
+        "力学性能",
+        "腐蚀形貌",
+        "模拟方法"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.ascjournal.com/down/vol18no3/Vol18no3_8.pdf"
+    }
   },
   {
     "id": "hz033",
@@ -909,7 +1561,27 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "High-performance steel structure",
+        "High strength steel",
+        "Low yield point steel",
+        "Buckling-restrained brace",
+        "Seismic"
+      ],
+      "zh": [
+        "高性能钢结构",
+        "高强钢",
+        "低屈服点钢",
+        "防屈曲支撑",
+        "抗震"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/364484000_Experimental_study_on_triple_grades_hybrid_high-performance_steel_structure_TGHSS_Members_and_joints"
+    }
   },
   {
     "id": "hz034",
@@ -935,7 +1607,27 @@
     "note": "Cyclic tests compared seven full-scale two-storey hybrid frames with a reference frame. Low-yield-point steel braces yielded before beam-end hinges formed. High-strength columns remained nearly elastic or developed limited plasticity at their bases.",
     "note_zh": "研究比较了 7 榀足尺两层单跨混用框架和 1 榀对照框架。低屈服点钢防屈曲支撑先屈服，普通钢梁端随后形成塑性铰，高强钢柱基本保持弹性或仅在柱脚有限屈服。",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "High-performance steel structure",
+        "High strength steel",
+        "Low yield point steel",
+        "Buckling-restrained brace",
+        "Seismic"
+      ],
+      "zh": [
+        "高性能钢结构",
+        "高强钢",
+        "低屈服点钢",
+        "防屈曲支撑",
+        "抗震"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/361924100_Development_of_triple_grades_hybrid_high-performance_steel_structure_TGHSS_Concept_and_experiments"
+    }
   },
   {
     "id": "hz035",
@@ -962,7 +1654,29 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "steel structure",
+        "retrofitting",
+        "panel zone",
+        "welded haunch",
+        "beam-to-column joint",
+        "cyclic test"
+      ],
+      "zh": [
+        "钢结构",
+        "加固改造",
+        "节点域",
+        "焊接加腋",
+        "梁柱节点",
+        "循环加载试验"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/341738804_Experimental_study_of_cyclic_behavior_of_retrofitted_beam-to-column_joints_with_welded_haunches"
+    }
   },
   {
     "id": "hz036",
@@ -988,7 +1702,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "beam-through steel structures",
+        "gravity load resisting systems",
+        "lateral load resisting systems",
+        "separation of structural systems"
+      ],
+      "zh": [
+        "贯通梁钢结构",
+        "竖向承重体系",
+        "抗侧力体系",
+        "结构体系分离"
+      ]
+    }
   },
   {
     "id": "hz037",
@@ -1015,7 +1743,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "beam-to-column joints",
+        "welded haunches",
+        "seismic retrofitting",
+        "joint seismic performance"
+      ],
+      "zh": [
+        "梁柱节点",
+        "焊接加腋",
+        "抗震加固",
+        "节点抗震性能"
+      ]
+    }
   },
   {
     "id": "hz038",
@@ -1042,7 +1784,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "wire arc additive manufacturing (WAAM)",
+        "computer numerical control (CNC)",
+        "metal 3D printing",
+        "deposition formability"
+      ],
+      "zh": [
+        "电弧增材制造（WAAM）",
+        "计算机数控（CNC）",
+        "金属 3D 打印",
+        "沉积成形性能"
+      ]
+    }
   },
   {
     "id": "hz039",
@@ -1072,7 +1828,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "triple grades hybrid high-performance steel structure (TGHSS)",
+        "high-strength steel columns",
+        "buckling-restrained braces (BRBs)",
+        "numerical analysis"
+      ],
+      "zh": [
+        "三种强度钢材混用高性能钢结构（TGHSS）",
+        "高强钢柱",
+        "防屈曲支撑（BRB）",
+        "数值分析"
+      ]
+    }
   },
   {
     "id": "hz040",
@@ -1099,7 +1869,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "S22053 duplex stainless steel",
+        "weld metal",
+        "mechanical properties",
+        "constitutive models"
+      ],
+      "zh": [
+        "S22053 双相不锈钢",
+        "焊缝金属",
+        "力学性能",
+        "本构模型"
+      ]
+    }
   },
   {
     "id": "hz041",
@@ -1129,7 +1913,23 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Q345GJ thick steel plates",
+        "base metal",
+        "butt welds",
+        "mechanical properties",
+        "constitutive models"
+      ],
+      "zh": [
+        "Q345GJ 厚钢板",
+        "母材",
+        "对接焊缝",
+        "力学性能",
+        "本构模型"
+      ]
+    }
   },
   {
     "id": "hz042",
@@ -1156,7 +1956,23 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "L-shaped steel columns",
+        "box-T built-up sections",
+        "combined compression and bending",
+        "global buckling",
+        "stability design"
+      ],
+      "zh": [
+        "L 形钢柱",
+        "方钢管与 T 形钢组合截面",
+        "压弯共同作用",
+        "整体屈曲",
+        "稳定设计"
+      ]
+    }
   },
   {
     "id": "hz043",
@@ -1185,7 +2001,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "prefabricated connections",
+        "stepped end plates",
+        "steel beam splices",
+        "seismic behaviour"
+      ],
+      "zh": [
+        "装配式连接",
+        "阶梯端板",
+        "钢梁拼接",
+        "抗震性能"
+      ]
+    }
   },
   {
     "id": "hz044",
@@ -1212,7 +2042,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "high-strength steel I-beams",
+        "box columns",
+        "plate reinforcement",
+        "beam-to-column joints"
+      ],
+      "zh": [
+        "高强钢工字梁",
+        "箱形柱",
+        "板件加强",
+        "梁柱节点"
+      ]
+    }
   },
   {
     "id": "hz045",
@@ -1236,7 +2080,29 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Retrofitting",
+        "Beam-to-column joint",
+        "Welded haunch",
+        "Cyclic test",
+        "Finite element analysis",
+        "Design method"
+      ],
+      "zh": [
+        "加固改造",
+        "梁柱节点",
+        "焊接加腋",
+        "循环加载试验",
+        "有限元分析",
+        "设计方法"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/373881237_Research_and_outlook_of_steel_beam-to-column_joints_retrofitted_by_welding_haunches"
+    }
   },
   {
     "id": "hz046",
@@ -1262,7 +2128,27 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "High-performance steel structure",
+        "High-strength steel",
+        "Low-yield-point steel",
+        "Buckling-restrained brace",
+        "seismic"
+      ],
+      "zh": [
+        "高性能钢结构",
+        "高强钢",
+        "低屈服点钢",
+        "防屈曲支撑",
+        "抗震"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/373882748_Research_on_high-performance_steel_structure_with_high-strength_steel_column_ordinary-strength_steel_beam_and_low-yield-point_steel_BRB"
+    }
   },
   {
     "id": "hz047",
@@ -1290,7 +2176,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "beam-through connections",
+        "concentrically braced frames (CBFs)",
+        "fully bolted connections",
+        "seismic behaviour"
+      ],
+      "zh": [
+        "贯通梁节点",
+        "中心支撑框架（CBF）",
+        "全螺栓连接",
+        "抗震性能"
+      ]
+    }
   },
   {
     "id": "hz048",
@@ -1317,7 +2217,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "high-strength steel",
+        "flange-plate connections",
+        "beam-to-column joints",
+        "seismic performance"
+      ],
+      "zh": [
+        "高强钢",
+        "翼缘板式连接",
+        "梁柱节点",
+        "抗震性能"
+      ]
+    }
   },
   {
     "id": "hz049",
@@ -1343,7 +2257,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "high-strength steel",
+        "cover plates",
+        "beam-to-column joints",
+        "connection reinforcement"
+      ],
+      "zh": [
+        "高强钢",
+        "盖板",
+        "梁柱节点",
+        "连接加强"
+      ]
+    }
   },
   {
     "id": "hz050",
@@ -1368,7 +2296,27 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "Stainless steel",
+        "Panel zone",
+        "Welded joint",
+        "Beam-to-column joint",
+        "Numerical simulation"
+      ],
+      "zh": [
+        "不锈钢",
+        "节点域",
+        "焊接节点",
+        "梁柱节点",
+        "数值模拟"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/355945889_Numerical_Study_of_Welded_Beam-to-Column_Joint_Panel_Zone_with_Duplex_Stainless_Steel"
+    }
   },
   {
     "id": "hz051",
@@ -1393,7 +2341,25 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "low yield point steel",
+        "Steel structure",
+        "Research advance",
+        "Technical specification"
+      ],
+      "zh": [
+        "低屈服点钢",
+        "钢结构",
+        "研究进展",
+        "技术规程"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://www.researchgate.net/publication/355945787_Research_Advances_of_Low_Yield_Point_Steels_in_Structures_and_Codification_of_Specification_in_China"
+    }
   },
   {
     "id": "hz052",
@@ -1418,7 +2384,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "steel beam-to-column joints",
+        "square concrete-filled steel tubular (CFST) columns",
+        "joint panel zones",
+        "design strength comparison"
+      ],
+      "zh": [
+        "钢梁柱节点",
+        "方钢管混凝土柱（CFST）",
+        "节点域",
+        "设计强度对比"
+      ]
+    }
   },
   {
     "id": "hz053",
@@ -1447,7 +2427,28 @@
     "note": "This review traces wire arc additive manufacturing (WAAM) from material tests to structural systems. Although stress–strain curves broadly resemble those of conventional steels, surface irregularities, porosity and cracking require explicit attention in structural design.",
     "note_zh": "综述覆盖从材料、构件到节点和结构体系的 WAAM 研究。材料应力与应变响应和传统结构钢相近，但设计仍需考虑表面起伏、气孔与裂纹。",
     "resource": "https://opaj.napstic.cn/periodicalArticle/0120260700775409",
-    "resource_type": "source"
+    "resource_type": "source",
+    "keywords": {
+      "en": [
+        "steel structure",
+        "wire arc additive manufacturing(WAAM)",
+        "3D printing",
+        "mechanical property",
+        "literature review"
+      ],
+      "zh": [
+        "钢结构",
+        "电弧增材制造(WAAM)",
+        "3D打印",
+        "力学性能",
+        "研究进展"
+      ],
+      "original": [
+        "en",
+        "zh"
+      ],
+      "source": "https://opaj.napstic.cn/periodicalArticle/0120260700775409"
+    }
   },
   {
     "id": "hz054",
@@ -1477,7 +2478,29 @@
     "note": "",
     "note_zh": "",
     "resource": "https://doaj.org/article/2ede1fd8b12d4e70b0601d698ffebbce",
-    "resource_type": "source"
+    "resource_type": "source",
+    "keywords": {
+      "en": [
+        "oujia building",
+        "hyperbolic glass curtain wall",
+        "insulated laminated glass",
+        "cold bending performance",
+        "cold bending test",
+        "finite element analysis"
+      ],
+      "zh": [
+        "Oujia Building",
+        "双曲玻璃幕墙",
+        "中空夹层玻璃",
+        "冷弯性能",
+        "冷弯试验",
+        "有限元分析"
+      ],
+      "original": [
+        "en"
+      ],
+      "source": "https://doaj.org/article/2ede1fd8b12d4e70b0601d698ffebbce"
+    }
   },
   {
     "id": "hz055",
@@ -1508,7 +2531,26 @@
     "note": "This review compares test data for heavy hot-rolled H-sections with Chinese code assumptions. Standard sampling captured average section properties well, while conventional residual stress patterns could lead to conservative column buckling predictions.",
     "note_zh": "对照中国规范复核重型热轧 H 型钢的试验数据。按规范取样能较好反映截面平均材性，但传统残余应力模型可能使柱稳定设计偏保守。",
     "resource": "https://www.sciengine.com/parse/pdf/1000-8993/CB2F8C7A97394C87BCC5403B64E0093C.pdf",
-    "resource_type": "pdf"
+    "resource_type": "pdf",
+    "keywords": {
+      "en": [
+        "hot-rolled heavy H-section steel",
+        "material properties",
+        "residual stress",
+        "stability design"
+      ],
+      "zh": [
+        "重型热轧H型钢",
+        "材料性能",
+        "残余应力",
+        "稳定设计"
+      ],
+      "original": [
+        "en",
+        "zh"
+      ],
+      "source": "https://www.sciengine.com/parse/pdf/1000-8993/CB2F8C7A97394C87BCC5403B64E0093C.pdf"
+    }
   },
   {
     "id": "hz056",
@@ -1538,7 +2580,21 @@
     "note": "",
     "note_zh": "",
     "resource": "https://opaj.napstic.cn/periodicalArticle/0120250901512345",
-    "resource_type": "source"
+    "resource_type": "source",
+    "keywords": {
+      "en": [
+        "undersized steel shear panel dampers",
+        "seismic energy dissipation",
+        "numerical optimisation",
+        "damper testing"
+      ],
+      "zh": [
+        "小规格剪切型金属阻尼器",
+        "抗震耗能",
+        "数值优化",
+        "阻尼器试验"
+      ]
+    }
   },
   {
     "id": "hz057",
@@ -1567,7 +2623,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "steel latticed columns",
+        "pocket base connections",
+        "seismic performance",
+        "column base testing"
+      ],
+      "zh": [
+        "格构式钢柱",
+        "杯口柱脚",
+        "抗震性能",
+        "柱脚试验"
+      ]
+    }
   },
   {
     "id": "hz058",
@@ -1593,7 +2663,27 @@
     "note": "",
     "note_zh": "",
     "resource": "https://opaj.napstic.cn/periodicalArticle/0120250901684624",
-    "resource_type": "source"
+    "resource_type": "source",
+    "keywords": {
+      "zh": [
+        "钢桁架",
+        "销轴节点",
+        "静载试验",
+        "数值模拟",
+        "承载能力"
+      ],
+      "en": [
+        "steel trusses",
+        "pin connections",
+        "static load tests",
+        "numerical simulation",
+        "load-bearing capacity"
+      ],
+      "original": [
+        "zh"
+      ],
+      "source": "https://opaj.napstic.cn/periodicalArticle/0120250901684624"
+    }
   },
   {
     "id": "hz059",
@@ -1623,7 +2713,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "regular tetrahedral modules",
+        "modular connections",
+        "monotonic tension",
+        "joint tensile behaviour"
+      ],
+      "zh": [
+        "正四面体模块",
+        "模块连接",
+        "单调拉伸",
+        "节点受拉性能"
+      ]
+    }
   },
   {
     "id": "hz060",
@@ -1649,7 +2753,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "steel trusses",
+        "pinned supports",
+        "pin connections",
+        "substructure testing"
+      ],
+      "zh": [
+        "钢桁架",
+        "销轴支座",
+        "销轴连接",
+        "子结构试验"
+      ]
+    }
   },
   {
     "id": "hz061",
@@ -1678,7 +2796,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "construction engineering",
+        "engineering inspection",
+        "construction testing",
+        "development trends"
+      ],
+      "zh": [
+        "建设工程",
+        "工程检验",
+        "工程检测",
+        "行业发展趋势"
+      ]
+    }
   },
   {
     "id": "hz062",
@@ -1707,7 +2839,21 @@
     "note": "",
     "note_zh": "",
     "resource": "https://www.civil.tsinghua.edu.cn/ce/info/1130/1780.htm",
-    "resource_type": "source"
+    "resource_type": "source",
+    "keywords": {
+      "en": [
+        "Tianjin Chow Tai Fook Financial Center",
+        "cast steel joints",
+        "complex joint geometry",
+        "structural performance analysis"
+      ],
+      "zh": [
+        "天津周大福金融中心",
+        "铸钢节点",
+        "复杂节点构造",
+        "结构性能分析"
+      ]
+    }
   },
   {
     "id": "hz063",
@@ -1734,7 +2880,23 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "high-rise residential buildings",
+        "steel structures",
+        "box-T built-up columns",
+        "seismic fortification intensity 8",
+        "seismic design"
+      ],
+      "zh": [
+        "高层住宅",
+        "钢结构",
+        "方钢管与 T 形钢组合柱",
+        "抗震设防烈度 8 度",
+        "抗震设计"
+      ]
+    }
   },
   {
     "id": "hz064",
@@ -1759,7 +2921,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "heavy hot-rolled H-sections",
+        "structural steel",
+        "residual stresses",
+        "experimental stress measurement"
+      ],
+      "zh": [
+        "重型热轧 H 型钢",
+        "结构钢",
+        "残余应力",
+        "应力测试"
+      ]
+    }
   },
   {
     "id": "hz065",
@@ -1786,7 +2962,23 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "triple grades hybrid high-performance steel structure (TGHSS)",
+        "high-strength steel columns",
+        "buckling-restrained braced frames",
+        "steel grade selection",
+        "structural design"
+      ],
+      "zh": [
+        "三种强度钢材混用高性能钢结构（TGHSS）",
+        "高强钢柱",
+        "防屈曲支撑框架",
+        "钢材强度等级选用",
+        "结构设计"
+      ]
+    }
   },
   {
     "id": "hz066",
@@ -1813,7 +3005,21 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "triple grades hybrid high-performance steel structure (TGHSS)",
+        "high-strength steel columns",
+        "low yield point steel braces",
+        "seismic behaviour"
+      ],
+      "zh": [
+        "三种强度钢材混用高性能钢结构（TGHSS）",
+        "高强钢柱",
+        "低屈服点钢支撑",
+        "抗震性能"
+      ]
+    }
   },
   {
     "id": "hz067",
@@ -1840,7 +3046,23 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "box-T built-up columns",
+        "box sections",
+        "T-sections",
+        "axial compression",
+        "column buckling"
+      ],
+      "zh": [
+        "方钢管与 T 形钢组合柱",
+        "方钢管",
+        "T 形钢",
+        "轴心受压",
+        "柱屈曲"
+      ]
+    }
   },
   {
     "id": "hz068",
@@ -1871,7 +3093,23 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "thick-flange steel beams",
+        "square concrete-filled steel tubular (CFST) columns",
+        "beam-to-column joints",
+        "seismic behaviour",
+        "numerical modelling"
+      ],
+      "zh": [
+        "厚翼缘钢梁",
+        "方钢管混凝土柱（CFST）",
+        "梁柱节点",
+        "抗震性能",
+        "数值建模"
+      ]
+    }
   },
   {
     "id": "hz069",
@@ -1899,6 +3137,22 @@
     "note": "",
     "note_zh": "",
     "resource": "",
-    "resource_type": ""
+    "resource_type": "",
+    "keywords": {
+      "en": [
+        "high-strength steel",
+        "moment-resisting frames (MRFs)",
+        "seismic response",
+        "dynamic analysis",
+        "seismic design"
+      ],
+      "zh": [
+        "高强钢",
+        "抗弯框架（MRF）",
+        "地震响应",
+        "动力分析",
+        "抗震设计"
+      ]
+    }
   }
 ]
