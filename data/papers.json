@@ -1,0 +1,1904 @@
+[
+  {
+    "id": "hz001",
+    "kind": "journal",
+    "year": 2025,
+    "authors": [
+      "Huatian Zhao",
+      "Jinhan Zhao",
+      "Gang Shi",
+      "Nanru Shao",
+      "Le Zhou"
+    ],
+    "title": "Investigation of pocket base connections for steel latticed columns: Simulation, mechanical model, and design",
+    "zh": "格构式钢柱杯口柱脚的模拟、力学模型与设计",
+    "zh_original": false,
+    "venue": "Structures",
+    "volume": "82",
+    "issue": "",
+    "pages": "110619",
+    "doi": "10.1016/j.istruc.2025.110619",
+    "topics": [
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz002",
+    "kind": "journal",
+    "year": 2023,
+    "authors": [
+      "Huatian Zhao",
+      "Gang Shi",
+      "Shuailing Li",
+      "Naizhou Zhang",
+      "Shanxiang Zhuang",
+      "Bin Zhu"
+    ],
+    "title": "Experimental and numerical study of undersized shear panel dampers with bolted connections",
+    "zh": "螺栓连接小规格剪切型阻尼器试验与数值分析",
+    "zh_original": false,
+    "venue": "Engineering Structures",
+    "volume": "280",
+    "issue": "",
+    "pages": "115699",
+    "doi": "10.1016/j.engstruct.2023.115699",
+    "topics": [
+      "B"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz003",
+    "kind": "journal",
+    "year": 2023,
+    "authors": [
+      "Huatian Zhao",
+      "Gang Shi",
+      "Yang Gao"
+    ],
+    "title": "Experimental study on cyclic behaviour of low yield point steel buckling-restrained braces",
+    "zh": "低屈服点钢防屈曲支撑循环性能试验",
+    "zh_original": false,
+    "venue": "Engineering Structures",
+    "volume": "277",
+    "issue": "",
+    "pages": "115464",
+    "doi": "10.1016/j.engstruct.2022.115464",
+    "topics": [
+      "B"
+    ],
+    "note": "Cyclic tests on nine full-scale buckling-restrained braces compared LY100, LY160 and LY225 cores. LY100 showed the strongest cyclic hardening, with strain-hardening adjustment factors of 2.50–2.94.",
+    "note_zh": "9 个足尺防屈曲支撑采用 LY100、LY160 和 LY225 芯材。循环加载下，LY100 的强化最显著，应变强化调整系数为 2.50–2.94。",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz004",
+    "kind": "journal",
+    "year": 2021,
+    "authors": [
+      "Huatian Zhao",
+      "Gang Shi",
+      "Xuesen Chen",
+      "Tanshu Xiao"
+    ],
+    "title": "Finite element analysis and design of retrofitted beam-to-column joints with welded haunches",
+    "zh": "焊接加腋加固梁柱节点的有限元分析与设计",
+    "zh_original": false,
+    "venue": "Journal of Constructional Steel Research",
+    "volume": "186",
+    "issue": "",
+    "pages": "106924",
+    "doi": "10.1016/j.jcsr.2021.106924",
+    "topics": [
+      "C"
+    ],
+    "note": "After validation against tests, a 16-model study of retrofitted joints identified haunch depth and column compression as the main influences on the gain in panel-zone moment resistance.",
+    "note_zh": "研究人员以试验核验有限元模型，对 16 个焊接加腋梁柱节点模型开展参数分析。加腋高度和柱轴压力是影响扩大节点域抗弯承载力增幅的主要因素。",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz005",
+    "kind": "journal",
+    "year": 2021,
+    "authors": [
+      "Huatian Zhao",
+      "Gang Shi",
+      "Xuesen Chen",
+      "Tanshu Xiao"
+    ],
+    "title": "Numerical simulation and mechanical model of steel beam-to-column joints retrofitted by haunches",
+    "zh": "加腋加固钢梁柱节点的数值模拟与力学模型",
+    "zh_original": false,
+    "venue": "Journal of Constructional Steel Research",
+    "volume": "185",
+    "issue": "",
+    "pages": "106858",
+    "doi": "10.1016/j.jcsr.2021.106858",
+    "topics": [
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz006",
+    "kind": "journal",
+    "year": 2026,
+    "authors": [
+      "Haokai Qian",
+      "Huatian Zhao",
+      "Gang Shi",
+      "Lu Yang",
+      "Zheng Li",
+      "Xin Meng",
+      "Leroy Gardner"
+    ],
+    "title": "Effects of active interlayer cooling on the mechanical properties of wire arc additively manufactured carbon steel",
+    "zh": "主动层间冷却对电弧增材制造碳钢力学性能的影响",
+    "zh_original": false,
+    "venue": "Thin-Walled Structures",
+    "volume": "231",
+    "issue": "",
+    "pages": "115535",
+    "doi": "10.1016/j.tws.2026.115535",
+    "topics": [
+      "D"
+    ],
+    "note": "Tests on 45 ER50-6 carbon steel coupons compared natural cooling with compressed air and water spray during wire arc additive manufacturing (WAAM). With active cooling, productivity reached up to 2.35 times that with natural cooling. Mean yield strength was similar, while fracture strain fell by up to 12%.",
+    "note_zh": "研究对比了三种冷却条件下的 45 个 ER50-6 电弧增材碳钢拉伸试样。采用主动层间冷却时，生产效率最高达到自然冷却的 2.35 倍，平均屈服强度接近，断裂应变最多降低 12%。",
+    "resource": "https://spiral.imperial.ac.uk/entities/publication/ba50e962-01c7-4633-b2f9-18f4386f2f5f",
+    "resource_type": "aam"
+  },
+  {
+    "id": "hz007",
+    "kind": "journal",
+    "year": 2026,
+    "authors": [
+      "Gang Shi",
+      "Jiuchong Wang",
+      "Naizhou Zhang",
+      "Le Zhou",
+      "Feng Zhou",
+      "Xiaoming Chen",
+      "Lianjin Bao",
+      "Huatian Zhao"
+    ],
+    "title": "Mechanical properties and constitutive model of the heat-affected zone in Q345GJ thick steel plates",
+    "zh": "Q345GJ 厚钢板热影响区的力学性能与本构模型",
+    "zh_original": false,
+    "venue": "Journal of Constructional Steel Research",
+    "volume": "236",
+    "issue": "",
+    "pages": "109929",
+    "doi": "10.1016/j.jcsr.2025.109929",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz008",
+    "kind": "journal",
+    "year": 2026,
+    "authors": [
+      "Shiqi Zhou",
+      "Gang Shi",
+      "Shihao Wang",
+      "Le Zhou",
+      "Huatian Zhao"
+    ],
+    "title": "Retrofitting of circular steel tubes against overall buckling using stiffened sleeves: Simulation and design",
+    "zh": "加劲套筒加固圆钢管整体稳定性能的模拟与设计",
+    "zh_original": false,
+    "venue": "Journal of Constructional Steel Research",
+    "volume": "236",
+    "issue": "",
+    "pages": "109999",
+    "doi": "10.1016/j.jcsr.2025.109999",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz009",
+    "kind": "journal",
+    "year": 2026,
+    "authors": [
+      "Meng Wang",
+      "Yuanming Zhang",
+      "Gang Shi",
+      "Huatian Zhao"
+    ],
+    "title": "Experimental study of bolted extended end-plate beam-column connections retrofitted with prefabricated cover plate components",
+    "zh": "预制盖板组件加固螺栓连接外伸端板梁柱节点试验",
+    "zh_original": false,
+    "venue": "Thin-Walled Structures",
+    "volume": "218",
+    "issue": "",
+    "pages": "113913",
+    "doi": "10.1016/j.tws.2025.113913",
+    "topics": [
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz010",
+    "kind": "journal",
+    "year": 2026,
+    "authors": [
+      "Meng Wang",
+      "Yuanming Zhang",
+      "Gang Shi",
+      "Huatian Zhao",
+      "Tao Lan",
+      "He Zhao"
+    ],
+    "title": "Improving mechanical performance of weak bolted endplate beam-column connections with prefabricated cover plate components under loading",
+    "zh": "荷载作用下预制盖板组件加固薄弱端板螺栓连接梁柱节点",
+    "zh_original": false,
+    "venue": "Engineering Structures",
+    "volume": "351",
+    "issue": "",
+    "pages": "121978",
+    "doi": "10.1016/j.engstruct.2025.121978",
+    "topics": [
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz011",
+    "kind": "journal",
+    "year": 2026,
+    "authors": [
+      "Shiqi Zhou",
+      "Huatian Zhao",
+      "Shihao Wang",
+      "Yifeng Liu",
+      "Jia Zhou",
+      "Gang Shi"
+    ],
+    "title": "Improving the buckling behaviour of circular steel tubes using prefabricated partial sleeves",
+    "zh": "预制局部套筒改善圆钢管屈曲性能",
+    "zh_original": false,
+    "venue": "Thin-Walled Structures",
+    "volume": "219",
+    "issue": "",
+    "pages": "114300",
+    "doi": "10.1016/j.tws.2025.114300",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz012",
+    "kind": "journal",
+    "year": 2026,
+    "authors": [
+      "Youtian Wang",
+      "Boshan Chen",
+      "Shuling Hu",
+      "Quanxi Ye",
+      "Yao Sun",
+      "Beibei Li",
+      "Huatian Zhao"
+    ],
+    "title": "Testing, simulation and design of hybrid stainless steel girders under shear",
+    "zh": "混合不锈钢梁受剪试验、模拟与设计",
+    "zh_original": false,
+    "venue": "Journal of Constructional Steel Research",
+    "volume": "236",
+    "issue": "",
+    "pages": "110000",
+    "doi": "10.1016/j.jcsr.2025.110000",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz013",
+    "kind": "journal",
+    "year": 2026,
+    "authors": [
+      "Chunlei Zhang",
+      "Huatian Zhao",
+      "Gang Shi",
+      "Qiong Wang",
+      "Fazhi Wang",
+      "Naizhou Zhang",
+      "Haokai Qian"
+    ],
+    "title": "Experimental investigation on seismic performance of modular integrated construction with photovoltaic glass curtain walls",
+    "zh": "光伏玻璃幕墙模块化集成建筑抗震性能试验",
+    "zh_original": false,
+    "venue": "Journal of Building Engineering",
+    "volume": "118",
+    "issue": "",
+    "pages": "114975",
+    "doi": "10.1016/j.jobe.2025.114975",
+    "topics": [
+      "B",
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz014",
+    "kind": "journal",
+    "year": 2025,
+    "authors": [
+      "Gang Shi",
+      "Naizhou Zhang",
+      "Lianjin Bao",
+      "Xiaoming Chen",
+      "Feng Zhou",
+      "Sheng Jiang",
+      "Huatian Zhao"
+    ],
+    "title": "Experimental investigation on local connection behaviour of thick-flange steel beam to CFST column joints under cyclic loadings",
+    "zh": "循环荷载下厚翼缘钢梁与钢管混凝土柱节点局部连接性能",
+    "zh_original": false,
+    "venue": "Engineering Structures",
+    "volume": "343",
+    "issue": "",
+    "pages": "121206",
+    "doi": "10.1016/j.engstruct.2025.121206",
+    "topics": [
+      "B",
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz015",
+    "kind": "journal",
+    "year": 2025,
+    "authors": [
+      "Gang Shi",
+      "Chenhao Liu",
+      "Ziqian Zhang",
+      "Le Zhou",
+      "Huatian Zhao"
+    ],
+    "title": "Experimental and numerical study on stability of symmetric L-shaped box-T section beam-column",
+    "zh": "对称 L 形方钢管与 T 形钢组合截面压弯构件稳定性",
+    "zh_original": false,
+    "venue": "Journal of Constructional Steel Research",
+    "volume": "235",
+    "issue": "",
+    "pages": "109914",
+    "doi": "10.1016/j.jcsr.2025.109914",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz016",
+    "kind": "journal",
+    "year": 2025,
+    "authors": [
+      "Gang Shi",
+      "Chenhao Liu",
+      "Ziqian Zhang",
+      "Le Zhou",
+      "Huatian Zhao"
+    ],
+    "title": "Experimental study on global buckling behaviour of T-shaped box-T section beam- column",
+    "zh": "T 形方钢管与 T 形钢组合截面压弯构件整体屈曲试验",
+    "zh_original": false,
+    "venue": "Engineering Structures",
+    "volume": "342",
+    "issue": "",
+    "pages": "120926",
+    "doi": "10.1016/j.engstruct.2025.120926",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz017",
+    "kind": "journal",
+    "year": 2025,
+    "authors": [
+      "Chunlei Zhang",
+      "Huatian Zhao",
+      "Gang Shi",
+      "Qiong Wang",
+      "Fazhi Wang",
+      "Jiuchong Wang"
+    ],
+    "title": "Experimental investigation of the flexural performance and photoelectric properties of building integrated photovoltaic (BIPV) laminated glass",
+    "zh": "建筑光伏一体化夹层玻璃的抗弯与光电性能试验",
+    "zh_original": false,
+    "venue": "Structures",
+    "volume": "81",
+    "issue": "",
+    "pages": "110293",
+    "doi": "10.1016/j.istruc.2025.110293",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz018",
+    "kind": "journal",
+    "year": 2025,
+    "authors": [
+      "Gang Shi",
+      "Jinhan Zhao",
+      "Huatian Zhao"
+    ],
+    "title": "Experimental and numerical study of pocket base connections for steel latticed columns under cyclic loadings",
+    "zh": "循环荷载下格构式钢柱杯口柱脚试验与数值模拟",
+    "zh_original": false,
+    "venue": "Structures",
+    "volume": "79",
+    "issue": "",
+    "pages": "109398",
+    "doi": "10.1016/j.istruc.2025.109398",
+    "topics": [
+      "B",
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz019",
+    "kind": "journal",
+    "year": 2025,
+    "authors": [
+      "Gang Shi",
+      "Muming Liu",
+      "Jing Luo",
+      "Huatian Zhao"
+    ],
+    "title": "Experimental study on the seismic behavior of steel joints between I-beam and box-T built-up section columns",
+    "zh": "工字钢梁与方钢管及 T 形钢组合截面柱节点抗震性能",
+    "zh_original": false,
+    "venue": "Thin-Walled Structures",
+    "volume": "216",
+    "issue": "",
+    "pages": "113626",
+    "doi": "10.1016/j.tws.2025.113626",
+    "topics": [
+      "B",
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz020",
+    "kind": "journal",
+    "year": 2025,
+    "authors": [
+      "Gang Shi",
+      "Naizhou Zhang",
+      "Lianjin Bao",
+      "Xiaoming Chen",
+      "Feng Zhou",
+      "Sheng Jiang",
+      "Huatian Zhao"
+    ],
+    "title": "Experimental study on cruciform welded connections with thick steel plates in moment-resisting beam-to-column joints",
+    "zh": "抗弯梁柱节点厚钢板十字形焊接连接试验",
+    "zh_original": false,
+    "venue": "Engineering Structures",
+    "volume": "331",
+    "issue": "",
+    "pages": "119914",
+    "doi": "10.1016/j.engstruct.2025.119914",
+    "topics": [
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz021",
+    "kind": "journal",
+    "year": 2025,
+    "authors": [
+      "Gang Shi",
+      "Chenhao Liu",
+      "Ziqian Zhang",
+      "Le Zhou",
+      "Huatian Zhao"
+    ],
+    "title": "Investigations on buckling behavior of asymmetric L-shaped box-T section columns under eccentric compression",
+    "zh": "非对称 L 形方钢管与 T 形钢组合截面柱偏心受压屈曲性能",
+    "zh_original": false,
+    "venue": "Thin-Walled Structures",
+    "volume": "211",
+    "issue": "",
+    "pages": "113047",
+    "doi": "10.1016/j.tws.2025.113047",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz022",
+    "kind": "journal",
+    "year": 2025,
+    "authors": [
+      "Jiaying Huang",
+      "Huatian Zhao",
+      "Yang Gao",
+      "Gang Shi"
+    ],
+    "title": "Numerical study on cyclic behaviour of triple grades hybrid high-performance steel structure",
+    "zh": "三种强度钢材混用结构循环性能数值研究",
+    "zh_original": false,
+    "venue": "Engineering Structures",
+    "volume": "327",
+    "issue": "",
+    "pages": "119605",
+    "doi": "10.1016/j.engstruct.2024.119605",
+    "topics": [
+      "A",
+      "B"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz023",
+    "kind": "journal",
+    "year": 2025,
+    "authors": [
+      "Gang Shi",
+      "Lintao Hou",
+      "Huatian Zhao"
+    ],
+    "title": "Numerical study on the seismic behaviour of high-strength steel moment-resisting frames: Multi-scale modelling and validation",
+    "zh": "高强钢抗弯框架抗震性能的多尺度建模与验证",
+    "zh_original": false,
+    "venue": "Thin-Walled Structures",
+    "volume": "208",
+    "issue": "",
+    "pages": "112807",
+    "doi": "10.1016/j.tws.2024.112807",
+    "topics": [
+      "A",
+      "B"
+    ],
+    "note": "Quasi-static and shaking-table tests provided benchmarks for beam–shell models of high-strength steel moment frames. Computation time fell by 41.0–66.9% relative to uniformly meshed all-shell models in the benchmark cases.",
+    "note_zh": "以拟静力和振动台试验核验高强钢抗弯框架的梁壳多尺度模型。相较于均匀网格全壳模型，所测算例的计算时间缩短了 41.0%–66.9%。",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz024",
+    "kind": "journal",
+    "year": 2025,
+    "authors": [
+      "Gang Shi",
+      "Sheng Jiang",
+      "Naizhou Zhang",
+      "Lintao Hou",
+      "Huatian Zhao"
+    ],
+    "title": "Seismic performance of double-sided plate-reinforced connections between steel beams and built-up box columns",
+    "zh": "钢梁与组合箱形柱双侧板加强节点的抗震性能",
+    "zh_original": false,
+    "venue": "Thin-Walled Structures",
+    "volume": "208",
+    "issue": "",
+    "pages": "112872",
+    "doi": "10.1016/j.tws.2024.112872",
+    "topics": [
+      "B",
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz025",
+    "kind": "journal",
+    "year": 2025,
+    "authors": [
+      "Gang Shi",
+      "Shiqi Zhou",
+      "Shihao Wang",
+      "Huatian Zhao"
+    ],
+    "title": "Retrofitting of circular steel tubes against overall buckling using stiffened sleeves: Concept and experiments",
+    "zh": "加劲套筒加固圆钢管整体稳定性能的概念与试验",
+    "zh_original": false,
+    "venue": "Thin-Walled Structures",
+    "volume": "208",
+    "issue": "",
+    "pages": "112868",
+    "doi": "10.1016/j.tws.2024.112868",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz026",
+    "kind": "journal",
+    "year": 2025,
+    "authors": [
+      "Jiaying Huang",
+      "Huatian Zhao",
+      "Yang Gao",
+      "Gang Shi"
+    ],
+    "title": "Finite element analysis and design of triple grades hybrid high-performance steel structure (TGHSS)",
+    "zh": "三种强度钢材混用结构的有限元分析与设计",
+    "zh_original": false,
+    "venue": "Engineering Structures",
+    "volume": "330",
+    "issue": "",
+    "pages": "119909",
+    "doi": "10.1016/j.engstruct.2025.119909",
+    "topics": [
+      "A",
+      "B"
+    ],
+    "note": "Pushover and nonlinear response history analyses compared combinations of steel grades. Relative to a conventional buckling-restrained braced frame, the hybrid designs studied showed 8.4–12% greater load capacity and 34–35% greater deformation capacity.",
+    "note_zh": "通过静力推覆和非线性时程分析比较钢级搭配。相对普通钢防屈曲支撑框架，所研究混用框架的承载力提高了 8.4%–12%，变形能力提高了 34%–35%。",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz027",
+    "kind": "journal",
+    "year": 2024,
+    "authors": [
+      "Naizhou Zhang",
+      "Sheng Jiang",
+      "Xiaoming Chen",
+      "Lianjin Bao",
+      "Feng Zhou",
+      "Huatian Zhao",
+      "Gang Shi"
+    ],
+    "title": "Experimental study on seismic behaviour of thick-flange steel beam to square CFST column joints with internal diaphragms",
+    "zh": "厚翼缘钢梁与方钢管混凝土柱内隔板节点抗震性能试验",
+    "zh_original": false,
+    "venue": "Engineering Structures",
+    "volume": "319",
+    "issue": "",
+    "pages": "118792",
+    "doi": "10.1016/j.engstruct.2024.118792",
+    "topics": [
+      "B",
+      "C"
+    ],
+    "note": "Cyclic tests on three internal-diaphragm joints connected beams with 40 mm flanges to square concrete-filled steel tubular columns. Thinner tube walls reduced joint resistance, stiffness and ductility.",
+    "note_zh": "三个内隔板式厚翼缘钢梁与方钢管混凝土柱节点均采用 40 mm 厚梁翼缘。循环加载试验显示，减薄柱壁会降低节点承载力、刚度和延性。",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz028",
+    "kind": "journal",
+    "year": 2024,
+    "authors": [
+      "Naizhou Zhang",
+      "Huatian Zhao",
+      "Lianjin Bao",
+      "Feng Zhou",
+      "Xiaoming Chen",
+      "Sheng Jiang",
+      "Gang Shi"
+    ],
+    "title": "Mechanical properties and constitutive models of butt-welds in Q345GJ thick steel plates",
+    "zh": "Q345GJ 厚钢板对接焊缝力学性能与本构模型",
+    "zh_original": false,
+    "venue": "Journal of Constructional Steel Research",
+    "volume": "213",
+    "issue": "",
+    "pages": "108321",
+    "doi": "10.1016/j.jcsr.2023.108321",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz029",
+    "kind": "journal",
+    "year": 2024,
+    "authors": [
+      "Sheng Jiang",
+      "Gang Shi",
+      "Naizhou Zhang",
+      "Lintao Hou",
+      "Huatian Zhao"
+    ],
+    "title": "Experimental study on seismic behavior of high strength steel flange-plate connections with box columns",
+    "zh": "高强钢箱形柱翼缘板连接的抗震性能试验",
+    "zh_original": false,
+    "venue": "Thin-Walled Structures",
+    "volume": "194",
+    "issue": "",
+    "pages": "111285",
+    "doi": "10.1016/j.tws.2023.111285",
+    "topics": [
+      "A",
+      "B",
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz030",
+    "kind": "journal",
+    "year": 2023,
+    "authors": [
+      "Naizhou Zhang",
+      "Huatian Zhao",
+      "Feng Zhou",
+      "Xiaoming Chen",
+      "Lianjin Bao",
+      "Gang Shi"
+    ],
+    "title": "Mechanical properties and constitutive model of Q345GJ thick steel plate in China",
+    "zh": "国产 Q345GJ 厚钢板力学性能与本构模型",
+    "zh_original": false,
+    "venue": "Construction and Building Materials",
+    "volume": "406",
+    "issue": "",
+    "pages": "133288",
+    "doi": "10.1016/j.conbuildmat.2023.133288",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz031",
+    "kind": "journal",
+    "year": 2023,
+    "authors": [
+      "Sheng Jiang",
+      "Gang Shi",
+      "Naizhou Zhang",
+      "Huatian Zhao",
+      "Teng Sun"
+    ],
+    "title": "Experimental study on seismic behavior of cover-plate connections between steel beams and high strength steel box columns",
+    "zh": "钢梁与高强钢箱形柱盖板加强节点抗震性能试验",
+    "zh_original": false,
+    "venue": "Thin-Walled Structures",
+    "volume": "193",
+    "issue": "",
+    "pages": "111208",
+    "doi": "10.1016/j.tws.2023.111208",
+    "topics": [
+      "A",
+      "B",
+      "C"
+    ],
+    "note": "Six full-scale cyclic tests paired Q355 beams with Q460 or Q690 box columns. Four of the five cover-plate connections exceeded 0.06 rad in peak storey drift and met AISC special moment frame criteria.",
+    "note_zh": "对 5 个盖板加强节点和 1 个未加强节点进行足尺循环加载，采用 Q355 钢梁和 Q460 或 Q690 箱形柱。其中 4 个加强节点的最大层间位移角超过 0.06 rad，满足 AISC 特殊抗弯框架要求。",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz032",
+    "kind": "journal",
+    "year": 2022,
+    "authors": [
+      "Qi Si",
+      "Yang Ding",
+      "Liang Zong",
+      "Hua-Tian Zhao"
+    ],
+    "title": "Mechanical behaviour of corroded structural steel subjected to monotonic tension",
+    "zh": "腐蚀结构钢的单调拉伸力学性能",
+    "zh_original": false,
+    "venue": "Advanced Steel Construction",
+    "volume": "18",
+    "issue": "3",
+    "pages": "707-714",
+    "doi": "10.18057/IJASC.2022.18.3.8",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz033",
+    "kind": "journal",
+    "year": 2022,
+    "authors": [
+      "Gang Shi",
+      "Huatian Zhao",
+      "Yang Gao"
+    ],
+    "title": "Experimental study on triple grades hybrid high-performance steel structure (TGHSS): Members and joints",
+    "zh": "三种强度钢材混用结构的构件与节点试验",
+    "zh_original": false,
+    "venue": "Engineering Structures",
+    "volume": "273",
+    "issue": "",
+    "pages": "115109",
+    "doi": "10.1016/j.engstruct.2022.115109",
+    "topics": [
+      "A",
+      "B",
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz034",
+    "kind": "journal",
+    "year": 2022,
+    "authors": [
+      "Gang Shi",
+      "Huatian Zhao",
+      "Yang Gao"
+    ],
+    "title": "Development of triple grades hybrid high-performance steel structure (TGHSS): Concept and experiments",
+    "zh": "三种强度钢材混用结构体系的概念与试验",
+    "zh_original": false,
+    "venue": "Engineering Structures",
+    "volume": "266",
+    "issue": "",
+    "pages": "114654",
+    "doi": "10.1016/j.engstruct.2022.114654",
+    "topics": [
+      "A",
+      "B"
+    ],
+    "note": "Cyclic tests compared seven full-scale two-storey hybrid frames with a reference frame. Low-yield-point steel braces yielded before beam-end hinges formed. High-strength columns remained nearly elastic or developed limited plasticity at their bases.",
+    "note_zh": "研究比较了 7 榀足尺两层单跨混用框架和 1 榀对照框架。低屈服点钢防屈曲支撑先屈服，普通钢梁端随后形成塑性铰，高强钢柱基本保持弹性或仅在柱脚有限屈服。",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz035",
+    "kind": "journal",
+    "year": 2020,
+    "authors": [
+      "Gang Shi",
+      "Huatian Zhao",
+      "Xuesen Chen",
+      "Tanshu Xiao"
+    ],
+    "title": "Experimental study of cyclic behavior of retrofitted beam-to-column joints with welded haunches",
+    "zh": "焊接加腋加固梁柱节点的循环性能试验",
+    "zh_original": false,
+    "venue": "Journal of Constructional Steel Research",
+    "volume": "171",
+    "issue": "",
+    "pages": "106146",
+    "doi": "10.1016/j.jcsr.2020.106146",
+    "topics": [
+      "B",
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz036",
+    "kind": "conference",
+    "year": 2025,
+    "authors": [
+      "Huatian Zhao",
+      "Wei Zhen",
+      "Xiaodong Wang",
+      "Gang Shi"
+    ],
+    "title": "Investigations and outlook of beam-through steel structure with separated gravity and lateral load resisting systems",
+    "zh": "竖向与抗侧力体系分离的贯通梁钢结构研究与展望",
+    "zh_original": false,
+    "venue": "The 12th International Conference on Advances in Steel Structures, Singapore",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz037",
+    "kind": "conference",
+    "year": 2025,
+    "authors": [
+      "Huatian Zhao",
+      "Gang Shi",
+      "Xuesen Chen",
+      "Tanshu Xiao"
+    ],
+    "title": "Investigations on seismic behavior of beam-to-column joints retrofitted by welding haunches",
+    "zh": "焊接加腋加固梁柱节点抗震性能",
+    "zh_original": false,
+    "venue": "The 13th International Symposium on Steel Structures & 14th Pacific Steel Structures Conference, Korea, 2025",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "B",
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz038",
+    "kind": "conference",
+    "year": 2025,
+    "authors": [
+      "Haokai Qian",
+      "Huatian Zhao",
+      "Zheng Li",
+      "Gang Shi",
+      "Lu Yang"
+    ],
+    "title": "Research on CNC-based wire arc additive manufacturing system and formability",
+    "zh": "基于数控系统的电弧增材制造与成形性能研究",
+    "zh_original": false,
+    "venue": "The 13th International Symposium on Steel Structures & 14th Pacific Steel Structures Conference, Korea, 2025",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "D"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz039",
+    "kind": "conference",
+    "year": 2025,
+    "authors": [
+      "Jiaying Huang",
+      "Jiulin Li",
+      "Jingcheng Liu",
+      "Tingyong Liu",
+      "Gang Shi",
+      "Yang Gao",
+      "Huatian Zhao"
+    ],
+    "title": "Numerical investigations of triple-grade hybrid high-performance steel structure (TGHSS)",
+    "zh": "三种强度钢材混用结构数值分析",
+    "zh_original": false,
+    "venue": "The 12th International Conference on Advances in Steel Structures, Singapore",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "A",
+      "B"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz040",
+    "kind": "conference",
+    "year": 2025,
+    "authors": [
+      "Jing Luo",
+      "Hailin Sun",
+      "Gang Shi",
+      "Shuailing Li",
+      "Huatian Zhao"
+    ],
+    "title": "Mechanical properties and constitutive models of duplex stainless steel S22053 and its weld",
+    "zh": "双相不锈钢 S22053 及其焊缝力学性能与本构模型",
+    "zh_original": false,
+    "venue": "The 12th International Conference on Advances in Steel Structures, Singapore",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz041",
+    "kind": "conference",
+    "year": 2025,
+    "authors": [
+      "Jiuchong Wang",
+      "Naizhou Zhang",
+      "Le Zhou",
+      "Huatian Zhao",
+      "Feng Zhou",
+      "Xiaoming Chen",
+      "Lianjin Bao",
+      "Gang Shi"
+    ],
+    "title": "Investigations of mechanical properties and constitutive models of Q345GJ thick steel plates: Base metal and butt welds",
+    "zh": "Q345GJ 厚钢板母材与对接焊缝的材料性能及本构模型",
+    "zh_original": false,
+    "venue": "The 12th International Conference on Advances in Steel Structures, Singapore",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz042",
+    "kind": "conference",
+    "year": 2025,
+    "authors": [
+      "Chenhao Liu",
+      "Gang Shi",
+      "Ziqian Zhang",
+      "Le Zhou",
+      "Huatian Zhao"
+    ],
+    "title": "Overall buckling behavior and design method of L-shaped box-T section beam-column",
+    "zh": "L 形组合截面压弯构件整体屈曲与设计",
+    "zh_original": false,
+    "venue": "The 13th International Symposium on Steel Structures & 14th Pacific Steel Structures Conference, Korea, 2025",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz043",
+    "kind": "conference",
+    "year": 2025,
+    "authors": [
+      "Shiqi Zhou",
+      "Jing Luo",
+      "Huatian Zhao",
+      "Robin Yang",
+      "Rui Dong",
+      "Xiaofeng Fu"
+    ],
+    "title": "Investigations on seismic behaviour of prefabricated stepped end-plate beam splice connections",
+    "zh": "预制阶梯端板梁拼接节点抗震性能",
+    "zh_original": false,
+    "venue": "The 13th International Symposium on Steel Structures & 14th Pacific Steel Structures Conference, Korea, 2025",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "B",
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz044",
+    "kind": "conference",
+    "year": 2024,
+    "authors": [
+      "Sheng Jiang",
+      "Gang Shi",
+      "Naizhou Zhang",
+      "Huatian Zhao"
+    ],
+    "title": "Research on plate-reinforced joints between high-strength steel I-shaped beams and box columns",
+    "zh": "高强钢工字梁与箱形柱板件加强节点研究",
+    "zh_original": false,
+    "venue": "18th World Conference on Earthquake Engineering (WCEE2024), Milan, Italy, 30 June–5 July 2024",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "A",
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz045",
+    "kind": "conference",
+    "year": 2023,
+    "authors": [
+      "Huatian Zhao",
+      "Gang Shi"
+    ],
+    "title": "Research and outlook of steel beam-to-column joints retrofitted by welding haunches",
+    "zh": "焊接加腋加固钢梁柱节点研究与展望",
+    "zh_original": false,
+    "venue": "ce/papers",
+    "volume": "6",
+    "issue": "3-4",
+    "pages": "413-416",
+    "doi": "10.1002/cepa.2659",
+    "topics": [
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz046",
+    "kind": "conference",
+    "year": 2023,
+    "authors": [
+      "Gang Shi",
+      "Huatian Zhao",
+      "Yang Gao"
+    ],
+    "title": "Research on high-performance steel structure with high-strength steel column, ordinary-strength steel beam, and low-yield-point steel BRB",
+    "zh": "高强钢柱、普通钢梁和低屈服点钢防屈曲支撑组成的高性能钢结构",
+    "zh_original": false,
+    "venue": "ce/papers",
+    "volume": "6",
+    "issue": "3-4",
+    "pages": "645-649",
+    "doi": "10.1002/cepa.2657",
+    "topics": [
+      "A",
+      "B"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz047",
+    "kind": "conference",
+    "year": 2023,
+    "authors": [
+      "Huatian Zhao",
+      "Gang Shi",
+      "Shuailing Li",
+      "Shanxiang Zhuang",
+      "Bin Zhu"
+    ],
+    "title": "Investigations on seismic behaviour of beam-through concentrically braced structure with fully bolted connections",
+    "zh": "全螺栓连接贯通梁中心支撑结构抗震性能",
+    "zh_original": false,
+    "venue": "12th International Symposium on Steel Structures, Jeju, Korea",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "B",
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz048",
+    "kind": "conference",
+    "year": 2023,
+    "authors": [
+      "Gang Shi",
+      "Xuesen Chen",
+      "Huatian Zhao"
+    ],
+    "title": "Investigations on Seismic Performance of High-Strength Steel Flange-Plate Beam-to-Column Joints",
+    "zh": "高强钢翼缘板式梁柱节点抗震性能",
+    "zh_original": false,
+    "venue": "12th International Symposium on Steel Structures, Jeju, Korea",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "A",
+      "B",
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz049",
+    "kind": "conference",
+    "year": 2023,
+    "authors": [
+      "Gang Shi",
+      "Xuesen Chen",
+      "Huatian Zhao"
+    ],
+    "title": "Research on high-strength steel cover-plate beam-to-column joints",
+    "zh": "高强钢盖板加强梁柱节点",
+    "zh_original": false,
+    "venue": "The 13th Pacific Structural Steel Conference (PSSC22), Chengdu, China",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "A",
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz050",
+    "kind": "conference",
+    "year": 2021,
+    "authors": [
+      "Huatian Zhao",
+      "Gang Shi",
+      "Zihong Lin"
+    ],
+    "title": "Numerical study of welded beam-to-column joint panel zone with duplex stainless steel",
+    "zh": "双相不锈钢焊接梁柱节点域数值研究",
+    "zh_original": false,
+    "venue": "11th International Symposium on Steel Structures, Jeju, Korea",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz051",
+    "kind": "conference",
+    "year": 2021,
+    "authors": [
+      "Gang Shi",
+      "Yang Gao",
+      "Huatian Zhao"
+    ],
+    "title": "Research advances of low yield point steels in structures and codification of specification in China",
+    "zh": "低屈服点钢在结构中的应用及中国规范编制进展",
+    "zh_original": false,
+    "venue": "11th International Symposium on Steel Structures, Jeju, Korea",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "B"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz052",
+    "kind": "conference",
+    "year": 2021,
+    "authors": [
+      "Naizhou Zhang",
+      "Gang Shi",
+      "Huatian Zhao"
+    ],
+    "title": "Comparison of panel zone design strength in steel beam to square CFST column joints",
+    "zh": "钢梁与方钢管混凝土柱节点域设计强度对比",
+    "zh_original": false,
+    "venue": "11th International Symposium on Steel Structures, Jeju, Korea",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz053",
+    "kind": "journal",
+    "year": 2026,
+    "authors": [
+      "Haokai Qian",
+      "Huatian Zhao",
+      "Gang Shi",
+      "Lu Yang",
+      "Zheng Li",
+      "Xin Meng",
+      "Leroy Gardner"
+    ],
+    "title": "Research advances and applications of 3D printed wire arc additively manufactured steel structures",
+    "zh": "3D打印电弧增材制造钢结构研究进展及应用",
+    "zh_original": true,
+    "venue": "Journal of Building Structures",
+    "volume": "47",
+    "issue": "5",
+    "pages": "1-25",
+    "doi": "10.14006/j.jzjgxb.2025.0241",
+    "topics": [
+      "D"
+    ],
+    "note": "This review traces wire arc additive manufacturing (WAAM) from material tests to structural systems. Although stress–strain curves broadly resemble those of conventional steels, surface irregularities, porosity and cracking require explicit attention in structural design.",
+    "note_zh": "综述覆盖从材料、构件到节点和结构体系的 WAAM 研究。材料应力与应变响应和传统结构钢相近，但设计仍需考虑表面起伏、气孔与裂纹。",
+    "resource": "https://opaj.napstic.cn/periodicalArticle/0120260700775409",
+    "resource_type": "source"
+  },
+  {
+    "id": "hz054",
+    "kind": "journal",
+    "year": 2026,
+    "authors": [
+      "Shuailing Li",
+      "Gang Shi",
+      "Fazhi Wang",
+      "Huatian Zhao",
+      "Xingqian Li",
+      "Dongxu Wang",
+      "Chunhai Zhang",
+      "Yiqiang Jia"
+    ],
+    "title": "Study on cold bending performance of glass curtain wall in Oujia building",
+    "zh": "玻璃幕墙冷弯性能研究",
+    "zh_original": false,
+    "venue": "Building Structure",
+    "volume": "56",
+    "issue": "20",
+    "pages": "135-140",
+    "doi": "10.19701/j.jzjg.20242125",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "https://doaj.org/article/2ede1fd8b12d4e70b0601d698ffebbce",
+    "resource_type": "source"
+  },
+  {
+    "id": "hz055",
+    "kind": "journal",
+    "year": 2025,
+    "authors": [
+      "Chenhao Liu",
+      "Huatian Zhao",
+      "Gang Shi",
+      "Jun Xing",
+      "Baoqiao Wu",
+      "Yansheng Liu",
+      "Yizhou Zhang",
+      "Zhe Wang",
+      "Jing Luo"
+    ],
+    "title": "Research progress on material properties and residual stress distribution of hot-rolled heavy H-section steel",
+    "zh": "重型热轧H型钢材料性能与残余应力研究进展",
+    "zh_original": true,
+    "venue": "Industrial Construction",
+    "volume": "55",
+    "issue": "8",
+    "pages": "32-38",
+    "doi": "10.3724/j.gyjzG25061704",
+    "topics": [
+      "E"
+    ],
+    "note": "This review compares test data for heavy hot-rolled H-sections with Chinese code assumptions. Standard sampling captured average section properties well, while conventional residual stress patterns could lead to conservative column buckling predictions.",
+    "note_zh": "对照中国规范复核重型热轧 H 型钢的试验数据。按规范取样能较好反映截面平均材性，但传统残余应力模型可能使柱稳定设计偏保守。",
+    "resource": "https://www.sciengine.com/parse/pdf/1000-8993/CB2F8C7A97394C87BCC5403B64E0093C.pdf",
+    "resource_type": "pdf"
+  },
+  {
+    "id": "hz056",
+    "kind": "journal",
+    "year": 2024,
+    "authors": [
+      "Xiaodong Wang",
+      "Huatian Zhao",
+      "Gang Shi",
+      "Shuailing Li",
+      "Wei Zhen",
+      "Lei Zhang",
+      "Shanxiang Zhuang",
+      "Bin Zhu"
+    ],
+    "title": "Numerical optimisation and experimental study of undersized steel shear panel dampers",
+    "zh": "小规格剪切型金属阻尼器数值优化与试验研究",
+    "zh_original": true,
+    "venue": "Journal of Building Structures",
+    "volume": "45",
+    "issue": "S2",
+    "pages": "479-489",
+    "doi": "10.14006/j.jzjgxb.2024.S2.0045",
+    "topics": [
+      "B"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "https://opaj.napstic.cn/periodicalArticle/0120250901512345",
+    "resource_type": "source"
+  },
+  {
+    "id": "hz057",
+    "kind": "journal",
+    "year": null,
+    "authors": [
+      "Yongzhong Pei",
+      "Jinhan Zhao",
+      "Pan Zhang",
+      "Chengcheng Wang",
+      "Huatian Zhao",
+      "Gang Shi"
+    ],
+    "title": "Experimental study on seismic performance of pocket base connection for steel latticed columns",
+    "zh": "格构式钢柱杯口柱脚抗震性能试验",
+    "zh_original": false,
+    "venue": "Engineering Mechanics",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "B",
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz058",
+    "kind": "journal",
+    "year": 2025,
+    "authors": [
+      "Runze Cai",
+      "Xuesen Chen",
+      "Huatian Zhao",
+      "Gang Shi"
+    ],
+    "title": "Research on the mechanical behavior of truss plate-reinforced pin joints in long-span steel structure under heavy load",
+    "zh": "大跨重载钢桁架销轴节点受力性能研究",
+    "zh_original": true,
+    "venue": "Journal of Building Structures",
+    "volume": "46",
+    "issue": "S1",
+    "pages": "332-342",
+    "doi": "10.14006/j.jzjgxb.2025.S1.0033",
+    "topics": [
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "https://opaj.napstic.cn/periodicalArticle/0120250901684624",
+    "resource_type": "source"
+  },
+  {
+    "id": "hz059",
+    "kind": "journal",
+    "year": 2026,
+    "authors": [
+      "Runze Cai",
+      "Xiao Yang",
+      "Teng Sun",
+      "Huatian Zhao",
+      "Gang Shi",
+      "Juan Cui",
+      "Sheng Jiang",
+      "Naizhou Zhang"
+    ],
+    "title": "Research on monotonic tensile performance of regular tetrahedral module joints",
+    "zh": "正四面体模块节点单调拉伸性能研究",
+    "zh_original": false,
+    "venue": "Building Structure",
+    "volume": "56",
+    "issue": "14",
+    "pages": "108-113",
+    "doi": "",
+    "topics": [
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz060",
+    "kind": "journal",
+    "year": 2026,
+    "authors": [
+      "Runze Cai",
+      "Xuesen Chen",
+      "Huatian Zhao",
+      "Gang Shi"
+    ],
+    "title": "Experimental study on the joint substructure of steel truss pin support",
+    "zh": "钢桁架销轴支座节点子结构试验研究",
+    "zh_original": false,
+    "venue": "Building Structure",
+    "volume": "56",
+    "issue": "14",
+    "pages": "114-119",
+    "doi": "",
+    "topics": [
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz061",
+    "kind": "conference",
+    "year": 2023,
+    "authors": [
+      "Sheng Jiang",
+      "Gang Shi",
+      "Yongzhi Zuo",
+      "Jing Luo",
+      "Huatian Zhao",
+      "Naizhou Zhang",
+      "Xu Yan"
+    ],
+    "title": "Current situation and development direction of inspection and testing for construction engineering",
+    "zh": "建设工程检验检测现状与发展方向",
+    "zh_original": false,
+    "venue": "The 23rd Chinese Conference on Modern Structural Engineering",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz062",
+    "kind": "journal",
+    "year": 2022,
+    "authors": [
+      "Gang Shi",
+      "Huatian Zhao",
+      "Chengxiao Rong",
+      "Dayi Ding",
+      "Wei Liu",
+      "Jian Zhou",
+      "Rong Wang"
+    ],
+    "title": "Performance analysis on complex cast steel joint of Tianjin Chow Tai Fook Financial Center",
+    "zh": "天津周大福金融中心复杂铸钢节点性能分析",
+    "zh_original": true,
+    "venue": "Building Structure",
+    "volume": "52",
+    "issue": "4",
+    "pages": "81-85",
+    "doi": "",
+    "topics": [
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "https://www.civil.tsinghua.edu.cn/ce/info/1130/1780.htm",
+    "resource_type": "source"
+  },
+  {
+    "id": "hz063",
+    "kind": "conference",
+    "year": 2022,
+    "authors": [
+      "Lijun Wang",
+      "Gang Shi",
+      "Zhe Wang",
+      "Huatian Zhao"
+    ],
+    "title": "Design of high-rise residential steel structures with box-t section columns in seismic intensity 8 region",
+    "zh": "方钢管−T形钢组合截面柱高层住宅8度区钢结构设计",
+    "zh_original": true,
+    "venue": "The First National Academic and Technical Conference of Inspection, Evaluation, Rehabilitation and Modification Committee of China Construction Metal Structure Association (CCMSA)",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "B",
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz064",
+    "kind": "abstract",
+    "year": 2024,
+    "authors": [
+      "Chenhao Liu",
+      "Gang Shi",
+      "Huatian Zhao"
+    ],
+    "title": "Experimental study on residual stress in hot-rolled heavy H-section steel",
+    "zh": "重型热轧 H 型钢残余应力试验",
+    "zh_original": false,
+    "venue": "Third Workshop of High Performance Steel Structures Research Council (HPSSRC), Beijing",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz065",
+    "kind": "abstract",
+    "year": 2024,
+    "authors": [
+      "Jiaying Huang",
+      "Huatian Zhao",
+      "Yang Gao",
+      "Gang Shi"
+    ],
+    "title": "Behaviour and design of triple grades hybrid high-performance steel structure (TGHSS)",
+    "zh": "三种强度钢材混用结构的性能与设计",
+    "zh_original": false,
+    "venue": "Third Workshop of High Performance Steel Structures Research Council (HPSSRC), Beijing",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "A",
+      "B"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz066",
+    "kind": "abstract",
+    "year": 2023,
+    "authors": [
+      "Jiaying Huang",
+      "Huatian Zhao",
+      "Yang Gao",
+      "Gang Shi"
+    ],
+    "title": "Study on seismic behaviour of triple grades hybrid high-performance steel structure (TGHSS)",
+    "zh": "三种强度钢材混用结构的抗震性能",
+    "zh_original": false,
+    "venue": "Second Academic and Technical Conference of the Inspection, Evaluation, Rehabilitation and Modification Committee of CCMSA, Chengdu",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "A",
+      "B"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz067",
+    "kind": "abstract",
+    "year": 2023,
+    "authors": [
+      "Chenhao Liu",
+      "Huatian Zhao",
+      "Ziqian Zhang",
+      "Le Zhou",
+      "Gang Shi"
+    ],
+    "title": "Investigations on buckling behavior of box-T section columns under axial load",
+    "zh": "组合截面柱轴压屈曲性能",
+    "zh_original": false,
+    "venue": "Second Academic and Technical Conference of the Inspection, Evaluation, Rehabilitation and Modification Committee of CCMSA, Chengdu",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "topics": [
+      "E"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz068",
+    "kind": "preprint",
+    "year": 2026,
+    "authors": [
+      "Le Zhou",
+      "Shiqi Zhou",
+      "Gang Shi",
+      "Naizhou Zhang",
+      "Xiaoming Chen",
+      "Lianjin Bao",
+      "Feng Zhou",
+      "Huatian Zhao"
+    ],
+    "title": "Numerical study on seismic behaviour of thick-flange steel beam-to-square CFST column joints",
+    "zh": "厚翼缘钢梁与方钢管混凝土柱节点抗震性能数值研究",
+    "zh_original": false,
+    "venue": "SSRN",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.2139/ssrn.6863055",
+    "topics": [
+      "B",
+      "C"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  },
+  {
+    "id": "hz069",
+    "kind": "preprint",
+    "year": 2026,
+    "authors": [
+      "Jiaying Huang",
+      "Huatian Zhao",
+      "Lintao Hou",
+      "Wei Zhen",
+      "Gang Shi"
+    ],
+    "title": "Seismic Behaviour of High-Strength Steel Moment-Resisting Frames: Dynamic Analysis and Design",
+    "zh": "高强钢抗弯框架的动力分析与设计",
+    "zh_original": false,
+    "venue": "SSRN",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.2139/ssrn.7012778",
+    "topics": [
+      "A",
+      "B"
+    ],
+    "note": "",
+    "note_zh": "",
+    "resource": "",
+    "resource_type": ""
+  }
+]
