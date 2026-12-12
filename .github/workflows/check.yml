@@ -1,0 +1,36 @@
+name: Check publications
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 1 1 * *"
+
+permissions:
+  contents: read
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Compare public metadata against curated records
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python tools/discover.py --output "$RUNNER_TEMP/candidates.json"
+      - name: Save review file even if one source is unavailable
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: candidates
+          path: ${{ runner.temp }}/candidates.json
+          if-no-files-found: error
+          retention-days: 45
+      - name: Flag failure
+        if: failure()
+        run: echo "::error::Publication check incomplete. Inspect the failed step and rerun."
