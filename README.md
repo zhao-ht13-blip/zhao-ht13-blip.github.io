@@ -4,16 +4,13 @@ Structural engineering · Imperial College London
 
 [Research website](https://zhao-ht13-blip.github.io/) · [ORCID](https://orcid.org/0000-0002-4915-9165) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=SC1jLlEAAAAJ) · [Imperial](https://profiles.imperial.ac.uk/huatian.zhao/publications)
 
-## Research
+## Research interests
 
-- [High-strength steel](https://zhao-ht13-blip.github.io/topics/high-strength-steel.html)
-- [Seismic performance and design](https://zhao-ht13-blip.github.io/topics/seismic-design.html)
-- [Steel and composite connections](https://zhao-ht13-blip.github.io/topics/steel-connections.html)
-- [Wire arc additive manufacturing](https://zhao-ht13-blip.github.io/topics/waam.html)
+Steel Structures, Metal Additive Manufacturing (3D Printing), Structural Retrofitting, High Performance Steel Structures, Construction Industrialisation.
 
 ## Reuse and citations
 
-The original papers and their DOI records are the sources for formal citation. Short bilingual research notes summarise selected studies and are not the authors’ original abstracts. Links to manuscripts point to their respective repositories. SSRN preprints and conference abstracts are identified separately. Always check the version before citing.
+The original papers and their DOI records are the sources for formal citation. Bilingual research notes summarise the work in our own words. Links to manuscripts point to their respective repositories. SSRN preprints and conference abstracts are identified separately. Always check the version before citing.
 
 - [Curated records](data/papers.json) · [JSON](https://zhao-ht13-blip.github.io/publications.json) · [CSL JSON](https://zhao-ht13-blip.github.io/publications.csl.json) · [BibTeX](https://zhao-ht13-blip.github.io/publications.bib)
 - Search locally with `python tools/search.py WAAM` or `python tools/search.py 10.1016/j.tws.2024.112807`.
@@ -23,5 +20,5 @@ The original papers and their DOI records are the sources for formal citation. S
 
 Use Python 3.11 or later. Build locally with `python build.py`, run `python tools/validate.py`, then serve the output with `python -m http.server 8000 --directory dist --bind 127.0.0.1`. The static files can also be opened offline. Set GitHub Pages to GitHub Actions. The Pages workflow builds and tests the site on every update to main.
 
-Edit data/papers.json. Retain existing record IDs for stable links. Assign each new publication the next unused hz number. Verify the DOI, author order, year, venue, volume and version. Use an empty DOI when unavailable. Add links to authorised versions only. Use an original Chinese title when documented. Otherwise label it as a translation with zh_original=false. Include a bilingual note only when supported by the paper. Check links before merging. [Monthly checks](tools/Updates.md) produce review candidates separately.
+Edit data/papers.json. Each record needs English and Chinese arrays in keywords.en and keywords.zh. For verified paper keywords, specify the source URL in keywords.source and the original language codes in keywords.original. Omit those two fields for editorial search terms. The build decodes group.jpg.b64 to serve the original JPEG as group.jpg. Retain existing record IDs for stable links. Assign each new publication the next unused hz number. Verify the DOI, author order, year, venue, volume and version. Use an empty DOI when unavailable. Add links to authorised versions only. Use an original Chinese title when documented. Otherwise label it as a translation with zh_original=false. Include a bilingual note only when supported by the paper. Check links before merging. [Monthly checks](tools/Updates.md) produce review candidates separately.
 
