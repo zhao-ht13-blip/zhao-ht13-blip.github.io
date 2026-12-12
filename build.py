@@ -105,7 +105,7 @@ def build_home():
  <section class="interests" id="research"><h2>{tr('Research interests','研究方向')}</h2><div><p>{fields}</p>{links(['Google Scholar','ORCID','Imperial','GitHub'])}</div></section>
  <section id="papers"><div class="bar"><h2>{tr('Publications','论文目录')}</h2><div class="formats">'''+''.join(anchor(path,tx) for path,tx in [('publications.bib','BibTeX'),('publications.csl.json','CSL JSON'),('publications.json','JSON')])+'</div></div>'
  body+=filters()+''.join(article(p,'') for p in papers)+'</section>'
- body+='<section id="profiles"><h2>'+tr('Academic profiles','学术主页')+'</h2><p>'+tr('Huatian Zhao holds a BEng and a PhD in Civil Engineering from Tsinghua University.','赵华田于清华大学土木工程系获得学士和博士学位。')+'</p>'+links(profiles)+'</section>'
+ body+='<section id="profiles"><h2>'+tr('Academic profiles','学术主页')+'</h2>'+links(profiles)+'</section>'
  layout('index.html','Huatian Zhao 赵华田 | Steel structures and metal additive manufacturing','Huatian Zhao, Imperial College London. Research on high-strength steel structures, seismic design, connections and WAAM. 赵华田钢结构研究与论文目录。',body,{'@type':'ProfilePage','mainEntity':person},'<meta name="google-site-verification" content="001-65_gwkbc1zOJwB3nBKTkBel3q3uew-XTBFLQovw" /><meta name="msvalidate.01" content="58B0D0E6C860A51AA73F3A7D45C1324E" />')
 def build_topic(c,v):
  sel=[by(n) for n in v[7]];seq=sel+[p for p in papers if c in p['topics'] and p not in sel]
