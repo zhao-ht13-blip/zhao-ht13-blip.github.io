@@ -104,7 +104,7 @@ def links(names):return '<div class="links">'+''.join(anchor(profiles[n],n) for 
 def build_home():
  fields=tr('Steel Structures, Metal Additive Manufacturing (3D Printing), Structural Retrofitting, High Performance Steel Structures, Construction Industrialisation.','钢结构、金属增材制造（3D 打印）、结构加固改造、高性能钢结构、建筑工业化。')
  body=f'''<img class="group-photo" width="2300" height="1840" src="group.jpg?v=wide-2300" alt="2023 graduation photograph of Gang Shi’s research group, Tsinghua University / 清华大学施刚课题组 2023 年毕业合影" fetchpriority="high">
- <section class="interests" id="research"><h2>{tr('Research interests','研究方向')}</h2><div><p>{fields}</p>{links(['Google Scholar','ORCID','Imperial','GitHub'])}</div></section>
+ <section class="interests" id="research"><h2>{tr('Research interests','研究方向')}</h2><div><p>{fields}</p></div></section>
  <section id="papers"><div class="bar"><h2>{tr('Publications','论文目录')}</h2><div class="formats">'''+''.join(anchor(path,tx) for path,tx in [('publications.bib','BibTeX'),('publications.csl.json','CSL JSON'),('publications.json','JSON')])+'</div></div>'
  body+=filters()+''.join(article(p,'') for p in papers)+'</section>'
  body+='<section id="profiles"><h2>'+tr('Academic profiles','学术主页')+'</h2>'+links(profiles)+'</section>'
