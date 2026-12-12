@@ -23,10 +23,10 @@ topics={
 'A':('high-strength-steel','High-strength steel','高强钢结构','How do steel grades influence where a frame yields?','钢材强度搭配如何影响框架屈服顺序？','Start with the eight-frame comparison, then examine the member and joint tests and the design analyses. The distinction between column strength and brace yield strength matters in interpreting the results.','先看 8 榀框架的对比试验，再对照构件与节点试验及设计分析。阅读时应区分柱材强度和支撑芯材的屈服强度。',[34,33,26],'HSS high strength steel TGHSS 三种强度钢材混用'),
 'B':('seismic-design','Seismic design','抗震性能与设计','What connects cyclic tests and frame analysis?','如何从循环试验走向整体框架分析？','Compare brace hardening in full-scale tests with the yielding sequence of hybrid frames. The beam–shell modelling study addresses computational efficiency and validation at frame level.','对照足尺支撑的循环强化和混用框架的屈服顺序，再查看梁壳多尺度模型在框架层面的验证与计算效率。',[3,34,23],'seismic cyclic behaviour behavior earthquake 抗震'),
 'C':('steel-connections','Steel connections','钢与组合结构节点','How do reinforcement details affect beam-to-column joints?','梁柱节点加强构造如何影响受力？','Compare cover plates at steel box columns, diaphragms in concrete-filled steel tubular columns and welded haunches for retrofits. Check the column type and loading protocol before comparing drift capacity.','分别查看箱形钢柱的盖板加强节点、钢管混凝土柱的内隔板节点及焊接加腋加固节点。比较变形能力前，先核对柱截面类型与加载制度。',[31,27,4],'joints connections 钢结构节点 连接'),
-'D':('waam','Metal 3D printing','金属结构 3D 打印','How does interlayer cooling affect WAAM carbon steel?','层间冷却如何影响电弧增材碳钢？','The tensile study compares production rate, yield strength and fracture strain. The review places these material data in the wider context of wire arc additively manufactured components and connections.','拉伸试验比较了生产效率、屈服强度及断裂应变。综述进一步讨论从材料数据到电弧增材制造构件与连接设计的研究进展。',[6,53],'WAAM 3D printing wire arc additive manufacturing 电弧增材制造 金属结构3D打印'),
-'E':('members-and-materials','Members and materials','构件与材料等','How are material properties linked to member behaviour?','材料性能如何影响构件受力？','Explore residual stress, stability, strengthening and studies of structural materials, building envelopes and modular construction.','涵盖残余应力、稳定、加固、结构材料、围护结构和模块化建造研究。',[55,8,13],'materials stability 构件 材料')}
+'D':('waam','Metal 3D printing','金属结构 3D 打印','How does interlayer cooling affect WAAM carbon steel?','层间冷却如何影响电弧增材碳钢？','The tensile study compares production rate, yield strength and fracture strain for natural cooling, compressed air and water spray.','研究比较了自然冷却、压缩空气冷却和水雾冷却三种条件下的生产效率、屈服强度和断裂应变。',[6],'WAAM 3D printing wire arc additive manufacturing 电弧增材制造 金属结构3D打印'),
+'E':('members-and-materials','Members and materials','构件与材料等','How are material properties linked to member behaviour?','材料性能如何影响构件受力？','Explore the mechanical properties of steel plates and welds, member stability, strengthening, building envelopes and modular construction.','涵盖钢板与焊缝的力学性能、构件稳定、加固、建筑围护结构和模块化建造研究。',[7,8,13],'materials stability 构件 材料')}
 kinds={'journal':('Journal article','期刊论文'),'preprint':('Preprint','预印本')}
-# Publish journal articles and preprints only, preserving permanent publication IDs.
+# The archive covers English-language journal articles and preprints. Preserve permanent IDs.
 papers=[p for p in papers if p['kind'] not in ('conference','abstract')]
 ids={p['id']:p for p in papers}
 assert len(ids)==len(papers)
@@ -73,7 +73,7 @@ def layout(file,title,description,body,schema,extra=''):
  schema={'@context':'https://schema.org','url':canonical,**schema}
  save(file,f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(description)}"><link rel="canonical" href="{e(canonical)}">
-<link rel="stylesheet" href="{prefix}site.css?v=3"><script src="{prefix}site.js?v=2" defer></script>{extra}
+<link rel="stylesheet" href="{prefix}site.css?v=4"><script src="{prefix}site.js?v=2" defer></script>{extra}
 <script type="application/ld+json">{encode(schema)}</script></head><body>
 <header>{brand}<nav>{anchor(h+'#research',tr('Research','研究方向'))}{anchor(h+'#papers',tr('Publications','论文目录'))}{anchor(h+'#profiles',tr('Profiles','学术主页'))}<button type="button" id="lang">中文</button></nav></header>
 <main>{body}</main><footer><b>Huatian Zhao · 赵华田</b> &nbsp; {anchor(profiles['ORCID'],'ORCID 0000-0002-4915-9165')}<br>
@@ -102,17 +102,9 @@ def filters():
 <button id="clear" type="button">{tr('Reset','重置')}</button></form><p id="count" class="meta" aria-live="polite"></p><p id="empty" hidden>{tr('No matching records. Try fewer terms or reset the filters.','没有匹配的记录，请减少关键词或重置筛选条件。')}</p>'''
 def links(names):return '<div class="links">'+''.join(anchor(profiles[n],n) for n in names)+'</div>'
 def build_home():
- fields=[
-  ('Steel Structures','钢结构'),
-  ('Metal Additive Manufacturing (3D Printing)','金属增材制造（3D 打印）'),
-  ('Structural Retrofitting','结构加固改造'),
-  ('High Performance Steel Structures','高性能钢结构'),
-  ('Construction Industrialisation','建筑工业化')]
- interests=''.join('<li>'+tr(*pair)+'</li>' for pair in fields)
- body=f'''<div class="profile-overview">
- <img class="group-photo" width="1600" height="1280" src="group.jpg?v=2023-graduation" alt="2023 graduation photograph of Gang Shi’s research group, Tsinghua University / 清华大学施刚课题组 2023 年毕业留念" fetchpriority="high">
- <section class="interests" id="research"><h2>{tr('Research interests','研究方向')}</h2><ul>{interests}</ul>{links(['Google Scholar','ORCID','Imperial','GitHub'])}</section>
- </div>
+ fields=tr('Steel Structures, Metal Additive Manufacturing (3D Printing), Structural Retrofitting, High Performance Steel Structures, Construction Industrialisation.','钢结构、金属增材制造（3D 打印）、结构加固改造、高性能钢结构、建筑工业化。')
+ body=f'''<img class="group-photo" width="2300" height="1840" src="group.jpg?v=wide-2300" alt="2023 graduation photograph of Gang Shi’s research group, Tsinghua University / 清华大学施刚课题组 2023 年毕业合影" fetchpriority="high">
+ <section class="interests" id="research"><h2>{tr('Research interests','研究方向')}</h2><div><p>{fields}</p>{links(['Google Scholar','ORCID','Imperial','GitHub'])}</div></section>
  <section id="papers"><div class="bar"><h2>{tr('Publications','论文目录')}</h2><div class="formats">'''+''.join(anchor(path,tx) for path,tx in [('publications.bib','BibTeX'),('publications.csl.json','CSL JSON'),('publications.json','JSON')])+'</div></div>'
  body+=filters()+''.join(article(p,'') for p in papers)+'</section>'
  body+='<section id="profiles"><h2>'+tr('Academic profiles','学术主页')+'</h2>'+links(profiles)+'</section>'
