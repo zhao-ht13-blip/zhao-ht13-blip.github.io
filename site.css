@@ -35,8 +35,8 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;background:#ff
 .links a,.sides a,.record,footer,.detail{overflow-wrap:anywhere}
 .more{margin:7px 0 20px}footer{margin-top:42px;border-top:2px solid var(--ink);padding-block:26px 55px}
 .tag{color:var(--teal)}[hidden],html[lang=en] .zh-only,html[lang=zh-CN] .en-only{display:none!important}
-html[lang=zh-CN] h3{font-family:"Microsoft YaHei",sans-serif;font-size:1.18rem;line-height:1.45}
-html[lang=zh-CN] h2{font-size:2rem}
+
+
 @media(max-width:850px){header{gap:16px}nav{gap:15px}
 .record{grid-template-columns:60px minmax(0,1fr)}
 .filters select{flex:1}
@@ -53,13 +53,10 @@ html[lang=zh-CN] h2{font-size:2rem}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .identity h1{font-size:clamp(2.05rem,3.6vw,3.1rem);line-height:1.12;margin:0;letter-spacing:-.036em}
-.identity h1 span{font:400 .52em/1.2 "Microsoft YaHei",sans-serif;color:var(--teal);letter-spacing:.10em;display:inline-block;margin-left:.35em;white-space:nowrap;vertical-align:.13em}
+.identity h1 span{font:500 27px/1.35 var(--zh-font);color:var(--teal);letter-spacing:0;display:inline-block;margin-left:.35em;white-space:nowrap;vertical-align:.13em}
 .identity p{font-size:.99rem;color:var(--muted);margin:6px 0 0}
 .group-photo{width:100%;height:auto;display:block}
-.interests{display:grid;grid-template-columns:23% 1fr;gap:2.6%;align-items:baseline;padding:25px 0 26px;border-bottom:1px solid var(--ink)}
-.interests h2,html[lang=zh-CN] .interests h2{font-size:clamp(1.3rem,2vw,1.65rem)}
-.interests p{margin:0;line-height:1.6;font-size:1.05rem}
-.interests .links{margin:10px 0 0}
+
 #papers{padding-top:23px}
 .formats{font-size:.89rem}
 .filters{margin:16px 0 20px}
@@ -71,5 +68,48 @@ html[lang=zh-CN] h2{font-size:2rem}
 .detail .keywords{font-size:1rem;margin-top:14px}
 .detail .keywords b{font-size:.94rem}
 #profiles{border-top:1px solid var(--line)}
-@media(max-width:930px){.interests{grid-template-columns:1fr;gap:9px}.identity p{font-size:.9rem}header{gap:16px;padding-block:20px}nav{gap:1rem}.filters{display:grid;grid-template-columns:1fr 1fr 1fr auto}.filters input{grid-column:1/-1}.filters>*{width:100%}}
-@media(max-width:620px){.identity h1{font-size:2rem}.identity p{font-size:.87rem}header{gap:13px;padding-block:18px 14px}nav{justify-content:space-between;width:100%;font-size:.88rem;gap:6px}.interests{padding:18px 0}.interests p{font-size:.97rem}.interests .links{font-size:.86rem;gap:5px 13px}.filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.filters>*{font-size:.88rem;padding:10px 6px}.bar{gap:6px}.formats{font-size:.82rem;gap:11px}.keywords{font-size:.90rem}.record{padding:18px 0}.record time{font-size:1.05rem}.record .type{margin-top:3px}.record h3{line-height:1.32}.group-photo{margin-inline:-5.55%;width:111.1%}.interests h2{font-size:1.38rem}}
+@media(max-width:930px){.identity p{font-size:.9rem}header{gap:16px;padding-block:20px}nav{gap:1rem}.filters{display:grid;grid-template-columns:1fr 1fr 1fr auto}.filters input{grid-column:1/-1}.filters>*{width:100%}}
+@media(max-width:620px){.identity h1{font-size:2rem}.identity p{font-size:.87rem}header{gap:13px;padding-block:18px 14px}nav{justify-content:space-between;width:100%;font-size:.88rem;gap:6px}.filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.filters>*{font-size:.88rem;padding:10px 6px}.bar{gap:6px}.formats{font-size:.82rem;gap:11px}.keywords{font-size:.90rem}.record{padding:18px 0}.record time{font-size:1.05rem}.record .type{margin-top:3px}.record h3{line-height:1.32}}
+
+:root{--zh-font:"Segoe UI","Microsoft YaHei","PingFang SC",Arial,sans-serif}
+.profile-overview{display:grid;grid-template-columns:53% 1fr;align-items:center;gap:5%;border-bottom:1px solid var(--line);padding-bottom:28px}
+.profile-overview .group-photo{width:100%;height:auto;display:block}
+.interests{padding:0;min-width:0}
+.interests h2{font-size:clamp(1.65rem,2.5vw,2.12rem)}
+.interests ul{list-style:none;padding:0;margin:18px 0 23px;font-size:1.06rem}
+.interests li{padding:5px 0;line-height:1.62}
+.interests .links{padding-top:19px;border-top:1px solid var(--line);gap:8px 18px}
+html[lang=zh-CN] body{font:15px/1.9 var(--zh-font)}
+html[lang=zh-CN] :is(h1,h2,h3,button,select,input,.type,.kicker,.tag,.record time,.brand),
+.zh-only,.detail .zh,#lang{font-family:var(--zh-font);letter-spacing:normal}
+html[lang=zh-CN] .identity h1{font-size:30px;font-weight:500;line-height:1.35}
+html[lang=zh-CN] .identity h1 span{font-size:30px;font-weight:500;vertical-align:baseline}
+html[lang=zh-CN] h2{font-size:23px;font-weight:650;line-height:1.5;letter-spacing:.01em}
+html[lang=zh-CN] h3{font-size:17px;font-weight:650;line-height:1.6}
+html[lang=zh-CN] :is(.detail,.subhero) h1{line-height:1.45;font-weight:600}
+html[lang=zh-CN] .interests ul{font-size:16px}
+html[lang=zh-CN] .interests li{line-height:1.9}
+html[lang=zh-CN] :is(.meta,.authors,.keywords,.summary p,nav,.links,.detail .authors,.sides,.type,.kicker,.filters>*,.identity p,.record .type,.tag,footer){letter-spacing:normal;font-size:15px}
+html[lang=zh-CN] :is(.type,.tag,nav,.sides,.record .type,.keywords b,footer){font-size:14px}
+html[lang=zh-CN] :is(.keywords,.summary p,.zh,.subhero .intro){line-height:1.9}
+html[lang=zh-CN] .record time{font-size:18px;font-weight:500;line-height:1.65}
+html[lang=zh-CN] :is(.type,.kicker,.tag,.keywords b){font-weight:600;text-transform:none}
+@media(max-width:930px){
+ .profile-overview{grid-template-columns:50% 1fr;gap:4%}
+ .interests ul{margin:13px 0}
+ .interests li{font-size:15px;padding:3px 0}
+ .interests .links{margin:10px 0 0;padding-top:12px;gap:4px 12px;font-size:.88rem}
+}
+@media(max-width:760px){
+ .identity h1 span{font-size:21px}
+ html[lang=zh-CN] .identity h1,html[lang=zh-CN] .identity h1 span{font-size:24px;line-height:1.4}
+ html[lang=zh-CN] h2{font-size:20px}
+ .profile-overview{display:block;padding-bottom:18px}
+ .profile-overview .group-photo{max-width:520px;margin:auto}
+ .interests{margin-top:19px}
+ .interests ul{margin:9px 0 10px}
+ .interests li{padding:1px 0}
+ .interests .links{margin:10px 0 0;border:none;padding:0}
+ .interests h2{font-size:1.45rem}
+ html[lang=zh-CN] .interests .links{font-size:14px}
+}
