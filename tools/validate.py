@@ -44,6 +44,14 @@ for f,p in files.items():
 assert count==len(data)==len(json.loads((out/'publications.csl.json').read_text('utf8')))
 assert len(ET.parse(out/'sitemap.xml').getroot())==len(files)
 assert (out/'publications.bib').read_text('utf8').count('\n@')==len(data)-1
-ET.parse(out/'frame.svg')
-print(f'PASS | {len(files)} pages | {links} internal links | {count} citations | {sum(bool(x["doi"]) for x in data)} DOI | JSON-LD, CSL, BibTeX, sitemap, SVG')
-
+home=(out/'index.html').read_text('utf8')
+if 'group.jpg' in home:
+ assert (out/'group.jpg').read_bytes().startswith(bytes.fromhex('FFD8FF'))
+ assert home.count('class="keywords"')==len(data)
+ assert not any(x in home for x in ('frame.svg','Selected studies','I study how steel grades','class="topiclist"'))
+ for item in data:
+  t=(out/'papers'/(item['id']+'.html')).read_text('utf8')
+  tags=item['keywords']
+  assert 'class="keywords"' in t
+  assert json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',t,re.S)[1])['keywords']==tags['en']+tags['zh']
+print(f'PASS | {len(files)} pages | {links} internal links | {count} citations | {sum(bool(x["doi"]) for x in data)} DOI | JSON-LD, CSL, BibTeX, sitemap')
