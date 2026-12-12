@@ -98,7 +98,7 @@ def build_home():
  counts=collections.Counter(p['kind'] for p in papers)
  body+='<p class="meta">'+' · '.join(str(counts[k])+' '+tr(labels[0].lower()+'s',labels[1]) for k,labels in kinds.items())+'</p>'+filters()+''.join(article(p,'') for p in papers)+'</section>'
  body+='<section id="profiles"><h2>'+tr('Academic profiles','学术主页')+'</h2><p>'+tr('Huatian Zhao holds a BEng and a PhD in Civil Engineering from Tsinghua University.','赵华田于清华大学土木工程系获得学士和博士学位。')+'</p>'+links(profiles)+'</section>'
- layout('index.html','Huatian Zhao 赵华田 | Steel structures and metal additive manufacturing','Huatian Zhao, Imperial College London. Research on high-strength steel structures, seismic design, connections and WAAM. 赵华田钢结构研究与论文目录。',body,{'@type':'ProfilePage','mainEntity':person})
+ layout('index.html','Huatian Zhao 赵华田 | Steel structures and metal additive manufacturing','Huatian Zhao, Imperial College London. Research on high-strength steel structures, seismic design, connections and WAAM. 赵华田钢结构研究与论文目录。',body,{'@type':'ProfilePage','mainEntity':person},'<meta name="google-site-verification" content="001-65_gwkbc1zOJwB3nBKTkBel3q3uew-XTBFLQovw" /><meta name="msvalidate.01" content="58B0D0E6C860A51AA73F3A7D45C1324E" />')
 def build_topic(c,v):
  sel=[by(n) for n in v[7]];seq=sel+[p for p in papers if c in p['topics'] and p not in sel]
  body=f'''<div class="subhero"><div class="kicker">{tr(v[1],v[2])}</div><h1>{tr(v[3],v[4])}</h1><p class="intro">{tr(v[5],v[6])}</p>{anchor('../index.html#papers',tr('All publications','全部论文'))}</div>'''
@@ -139,5 +139,8 @@ save('publications.bib','\n'.join(map(bib,papers)))
 save('robots.txt','User-agent: *\nAllow: /\n\nSitemap: '+base+'/sitemap.xml\n')
 save('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+e(base+'/'+p)+'</loc></url>\n' for p in ['']+list(map(tn,topics))+list(map(pn,papers)))+'</urlset>')
 save('.nojekyll','')
+# Public ownership proof for IndexNow
+indexnow_key='031620b5b491abb81fd1a23efc9b2075'
+save(indexnow_key+'.txt',indexnow_key)
 print('Generated',len(papers),'records including',len(doi),'DOIs.')
 
